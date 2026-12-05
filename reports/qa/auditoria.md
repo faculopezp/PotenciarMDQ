@@ -15,7 +15,7 @@ País:
 | 2023 | 557168 | 33.1 | 15.6 | 100.0 | 0.0 | 0.0 | 0.0 | 1.3 |
 | 2024 | 578592 | 36.5 | 17.0 | 100.0 | 0.0 | 0.0 | 0.0 | 1.6 |
 | 2025 | 597783 | 33.6 | 22.7 | 100.0 | 0.0 | 0.0 | 0.0 | 1.6 |
-| 2026 | 419199 | 31.9 | 26.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.6 |
+| 2026 | 463931 | 31.5 | 26.2 | 0.0 | 0.0 | 0.0 | 0.0 | 1.6 |
 
 Foco (MDQ):
 
@@ -28,35 +28,35 @@ Foco (MDQ):
 | 2023 | 7571 | 47.2 | 19.2 | 100.0 | 0.0 | 0.0 | 0.0 | 0.4 |
 | 2024 | 7530 | 48.3 | 25.2 | 100.0 | 0.0 | 0.0 | 0.0 | 0.3 |
 | 2025 | 6825 | 48.4 | 18.4 | 100.0 | 0.0 | 0.0 | 0.0 | 0.4 |
-| 2026 | 4455 | 47.3 | 6.6 | 0.0 | 0.0 | 0.0 | 0.0 | 2.2 |
+| 2026 | 4878 | 47.3 | 7.0 | 0.0 | 0.0 | 0.0 | 0.0 | 2.5 |
 
 Foco 2021+, por segmento:
 
 | segmento | movimientos | pct_sin_operador | pct_sin_aeronave | pct_sin_pasajeros |
 |---|---|---|---|---|
-| linea_regular | 15665 | 0.3 | 1.7 | 0.0 |
-| privado | 6587 | 92.0 | 7.4 | 0.0 |
-| oficial | 6265 | 85.7 | 82.6 | 0.0 |
-| taxi_aereo | 5055 | 88.4 | 6.3 | 0.0 |
-| instruccion | 2659 | 89.7 | 0.2 | 0.0 |
-| charter_linea | 475 | 18.5 | 49.9 | 0.0 |
+| linea_regular | 15850 | 0.3 | 1.7 | 0.0 |
+| privado | 6637 | 91.9 | 7.5 | 0.0 |
+| oficial | 6360 | 85.5 | 82.0 | 0.0 |
+| taxi_aereo | 5126 | 88.4 | 6.2 | 0.0 |
+| instruccion | 2676 | 89.7 | 0.2 | 0.0 |
+| charter_linea | 480 | 18.3 | 49.4 | 0.0 |
 | trabajo_aereo | 19 | 100.0 | 0.0 | 0.0 |
 
 ## 2A. Operador por matrícula
 
 | ambito | faltan_con_matricula | recuperables_unanime | matricula_con_algun_dato |
 |---|---|---|---|
-| MDQ | 2109 | 431 | 824 |
-| resto del país | 131409 | 20229 | 42853 |
+| MDQ | 2305 | 467 | 933 |
+| resto del país | 143759 | 23198 | 48613 |
 
 Foco, por segmento:
 
 | segmento | faltan_con_matricula | recuperables_unanime |
 |---|---|---|
-| privado | 753 | 28 |
-| oficial | 589 | 161 |
-| taxi_aereo | 475 | 53 |
-| instruccion | 286 | 186 |
+| privado | 796 | 28 |
+| oficial | 661 | 186 |
+| taxi_aereo | 539 | 57 |
+| instruccion | 303 | 193 |
 | charter_linea | 4 | 2 |
 | linea_regular | 2 | 1 |
 
@@ -64,35 +64,35 @@ Qué se recupera (foco, top 12):
 
 | valor_recuperado | movimientos |
 |---|---|
+| OFICIAL INSPECTOR MARIO E. WALLACE- POLICIA DE LA PROV. DE BS AS- CIAC TIPO III | 88 |
 | CENTRO DE EXTENSION PROFESIONAL AERONAUTICA PREFECTURA NAVAL ARGENTINA CEPA - CIAC TIPO I | 84 |
-| OFICIAL INSPECTOR MARIO E. WALLACE- POLICIA DE LA PROV. DE BS AS- CIAC TIPO III | 71 |
 | FLIGHT TRAINING AMERICA- MK AEROMEDIA S.A | 65 |
 | PRO FLIGHT ACADEMY SRL-CIAC TIPO III | 43 |
-| JUST FLIGHT S.A. "ROYAL CLASS" | 34 |
-| CWO S.A. - SUN FLIGHT- CIAC TIPO II | 25 |
+| JUST FLIGHT S.A. "ROYAL CLASS" | 30 |
+| CWO S.A. - SUN FLIGHT- CIAC TIPO II | 29 |
+| CEAP - AERO CHANNEL S.R.L- CIAC TIPO II | 15 |
 | SAETA | 14 |
-| CEAP - AERO CHANNEL S.R.L- CIAC TIPO II | 13 |
-| RADIAL 340 S.A.S.- CIAC TIPO II | 10 |
-| PRESIDENCIA DE LA NACION | 10 |
+| PRESIDENCIA DE LA NACION | 12 |
+| FLIGHT CENTER- TWR S.R.L-CIAC TIPO III | 11 |
 | TWR SRL | 10 |
-| FLIGHT CENTER- TWR S.R.L-CIAC TIPO III | 9 |
+| RADIAL 340 S.A.S.- CIAC TIPO II | 10 |
 
 ## 2B. Aeronave por matrícula
 
 | ambito | faltan_con_matricula | recuperables_unanime | matricula_con_algun_dato |
 |---|---|---|---|
-| MDQ | 295 | 0 | 0 |
-| resto del país | 108681 | 0 | 0 |
+| MDQ | 343 | 0 | 0 |
+| resto del país | 121025 | 0 | 0 |
 
 Foco, por segmento:
 
 | segmento | faltan_con_matricula | recuperables_unanime |
 |---|---|---|
-| oficial | 211 | 0 |
-| privado | 41 | 0 |
-| taxi_aereo | 21 | 0 |
+| oficial | 249 | 0 |
+| privado | 48 | 0 |
+| taxi_aereo | 23 | 0 |
 | charter_linea | 12 | 0 |
-| linea_regular | 10 | 0 |
+| linea_regular | 11 | 0 |
 
 Qué se recupera (foco, top 12):
 
@@ -104,19 +104,19 @@ Comparación con la regla vigente (operador con >= 80 % de consistencia):
 
 | operador_inferido_80 | en_foco |
 |---|---|
-| 51611 | 1552 |
+| 56299 | 1645 |
 
 Aeronave faltante con matrícula presente en OpenSky (registro externo):
 
 | faltan_con_matricula | con_tipo_en_opensky | en_foco |
 |---|---|---|
-| 108976 | 0 | 0 |
+| 121368 | 0 | 0 |
 
 Tipo de aeronave en tar1090-db (base comunitaria de transpondedores) contra el tipo que informa ANAC para la misma matrícula (código OACI):
 
 | matriculas_comparables | mismo_tipo | pct_tipo | misma_familia | tipo_desconocido_en_la_base |
 |---|---|---|---|---|
-| 549 | 510 | 92.9 | 520 | 26 |
+| 554 | 514 | 92.8 | 526 | 27 |
 
 (Las diferencias de tipo son variantes de la misma familia: CJ1/CJ M2, Learjet 45/40/75, 182/182RG; tar1090-db solo se aplica cuando su tipo ya existe en la base.)
 
@@ -124,12 +124,12 @@ Completado por tar1090-db (movimientos sin aeronave en ANAC):
 
 | ambito | aeronave_modelo | movimientos |
 |---|---|---|
-| MDQ | Learjet 60 | 2 |
 | MDQ | Bell 407 | 2 |
-| resto del país | Cessna 182 | 307 |
-| resto del país | Bell 407 | 297 |
-| resto del país | Cessna 208B Grand Caravan | 206 |
-| resto del país | Learjet 60 | 153 |
+| MDQ | Learjet 60 | 2 |
+| resto del país | Cessna 182 | 333 |
+| resto del país | Bell 407 | 328 |
+| resto del país | Cessna 208B Grand Caravan | 223 |
+| resto del país | Learjet 60 | 175 |
 | resto del país | Cessna Citation Bravo (550B) | 28 |
 | resto del país | De Havilland Canada DHC-6 Twin Otter | 4 |
 | resto del país | Boeing 737-800 | 1 |
@@ -138,8 +138,8 @@ Completado por tar1090-db (movimientos sin aeronave en ANAC):
 
 | ambito | movimientos_con_par_unico | operador_recuperable | aeronave_recuperable | pasajeros_recuperables | aeronave_distinta_en_cada_extremo |
 |---|---|---|---|---|---|
-| MDQ | 2646 | 38 | 0 | 0 | 0 |
-| resto del país | 195792 | 1154 | 0 | 0 | 2 |
+| MDQ | 2899 | 45 | 0 | 0 | 0 |
+| resto del país | 218857 | 1289 | 0 | 0 | 2 |
 
 ## 2D. Portal municipal 2015–2019 ↔ ANAC 2019 (foco)
 
@@ -187,8 +187,8 @@ Validación en el foco (vuelos no regulares con operador y avión informados; se
 
 | dato | recuperados | coinciden | pct_coinciden |
 |---|---|---|---|
-| aeronave | 476 | 457 | 96.0 |
-| operador | 412 | 407 | 98.8 |
+| aeronave | 481 | 462 | 96.0 |
+| operador | 416 | 411 | 98.8 |
 
 ## 2G. Operador por la consulta de Afectación de ANAC
 
@@ -196,23 +196,23 @@ Validación: movimientos con operador informado por ANAC cuya matrícula figura 
 
 | ambito | movimientos | coinciden | pct |
 |---|---|---|---|
-| MDQ | 1910 | 1909 | 99.9 |
-| resto del país | 172133 | 171968 | 99.9 |
+| MDQ | 2059 | 2057 | 99.9 |
+| resto del país | 188012 | 187822 | 99.9 |
 
 Desacuerdos más frecuentes (operador ANAC ≠ empresa afectada):
 
 | operador_anac | empresa_afectada | movimientos |
 |---|---|---|
-| JUST FLIGHT S.A. "ROYAL CLASS" | VOLAR S.A. | 108 |
+| JUST FLIGHT S.A. "ROYAL CLASS" | VOLAR S.A. | 124 |
 | DIGITAL AIR TAXI S.A. | FEELING AIR S.A. | 26 |
+| CICA | AEROTEC ARGENTINA S.A. | 7 |
 | HANGAR UNO S.A- CIAC TIPO II | HANGAR UNO S.A. | 6 |
-| JUST FLIGHT S.A. "ROYAL CLASS" | PRIVATE AVIATION CONSULTING S.A. | 3 |
-| SERV. Y EMPRENDIMIENTOS AERONÁUTICOS S.A | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 2 |
+| JUST FLIGHT S.A. "ROYAL CLASS" | PRIVATE AVIATION CONSULTING S.A. | 6 |
 | SEA CO AVIATION | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 2 |
 | SERV AEREOS SUDAMERICANOS S.A. | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 2 |
-| CICA | AEROTEC ARGENTINA S.A. | 2 |
-| SAPSA | SERV. AER. PATAGONICOS S.A. | 1 |
-| BAIRES FLY SA | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 1 |
+| JUST FLIGHT S.A. "ROYAL CLASS" | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 2 |
+| SERV. Y EMPRENDIMIENTOS AERONÁUTICOS S.A | SERV. EMPRENDIM. AERON. S.A. (FLYZAR) | 2 |
+| INTERNATIONAL AERO | AERORUTAS S.A. DE TRANSP. AER. | 1 |
 
 ## 2F. Aeronaves del Estado: operador por prefijo de la identificación (2026)
 
@@ -220,37 +220,37 @@ Contrastación con los vuelos que traen operador en ANAC. Los desacuerdos son ca
 
 | patron | regla | movimientos | con_operador_anac | coinciden | completados | completados_foco |
 |---|---|---|---|---|---|---|
-| ^(C|M|A|T|H|E|ET|F|VR|V|TC)[0-9]+$ | FUERZA AEREA ARGENTINA | 10468 | 4997 | 4955 | 5471 | 65 |
-| ^PA[0-9]+$ | PREFECTURA NAVAL ARGENTINA | 1552 | 32 | 25 | 1520 | 271 |
-| ^[0-9][A-Z][0-9]+$ | ARMADA ARGENTINA | 1245 | 15 | 0 | 1230 | 56 |
-| ^PG[0-9]+$ | FUERZA AEREA ARGENTINA | 1176 | 194 | 193 | 982 | 32 |
-| ^AE[0-9]+$ | EJERCITO ARGENTINO | 779 | 739 | 733 | 40 | 0 |
-| ^GN[0-9]+$ | GENDARMERIA NACIONAL ARGENTINA | 206 | 27 | 25 | 179 | 2 |
-| ^PF[0-9]+$ | POLICIA FEDERAL ARGENTINA | 99 | 28 | 22 | 71 | 2 |
+| ^(C|M|A|T|H|E|ET|F|VR|V|TC)[0-9]+$ | FUERZA AEREA ARGENTINA | 11571 | 5530 | 5485 | 6041 | 65 |
+| ^PA[0-9]+$ | PREFECTURA NAVAL ARGENTINA | 1636 | 33 | 26 | 1603 | 296 |
+| ^[0-9][A-Z][0-9]+$ | ARMADA ARGENTINA | 1549 | 25 | 0 | 1524 | 67 |
+| ^PG[0-9]+$ | FUERZA AEREA ARGENTINA | 1253 | 206 | 205 | 1047 | 33 |
+| ^AE[0-9]+$ | EJERCITO ARGENTINO | 892 | 843 | 837 | 49 | 0 |
+| ^GN[0-9]+$ | GENDARMERIA NACIONAL ARGENTINA | 210 | 27 | 25 | 183 | 2 |
+| ^PF[0-9]+$ | POLICIA FEDERAL ARGENTINA | 103 | 28 | 22 | 75 | 2 |
 
 Modelo por serie con identificación pública (config/estatales.yaml → series):
 
 | serie | aeronave_modelo | movimientos | en_foco |
 |---|---|---|---|
 | T94 | Embraer ERJ-140 | 564 | 94 |
-| T99 | Boeing 737-700 | 464 | 86 |
+| T99 | Boeing 737-700 | 468 | 88 |
+| T95 | Embraer ERJ-140 | 365 | 36 |
 | TC53 | Fokker F28/F100 | 337 | 42 |
-| PA25 | Beechcraft King Air 350 (B300) | 284 | 10 |
-| T95 | Embraer ERJ-140 | 256 | 22 |
-| PA40 | Airbus AS365 Dauphin | 202 | 111 |
-| PA41 | Airbus AS365 Dauphin | 171 | 34 |
+| PA25 | Beechcraft King Air 350 (B300) | 288 | 10 |
+| PA40 | Airbus AS365 Dauphin | 221 | 130 |
+| PA41 | Airbus AS365 Dauphin | 175 | 34 |
+| PA43 | Airbus AS365 Dauphin | 149 | 50 |
 | PA22 | Beechcraft King Air 350 (B300) | 144 | 29 |
-| PA43 | Airbus AS365 Dauphin | 130 | 50 |
 | TC66 | Lockheed C-130 Hercules | 123 | 4 |
+| PG380 | Cessna 180 | 67 | 33 |
 | TC64 | Lockheed C-130 Hercules | 64 | 2 |
-| PG380 | Cessna 180 | 63 | 32 |
 
 ## 4. Aplicado en la base (fct_movimiento)
 
 | ambito | operador_por_matricula | operador_por_otro_extremo | operador_por_prefijo_estatal | operador_otro_extremo_sin_matricula | operador_anac_version_anterior | operador_afectacion_anac | aeronave_anac_version_anterior | aeronave_del_municipio | aeronave_por_serie_estatal | aeronave_otro_extremo_sin_matricula | aeronave_por_asientos_yvera | aeronave_por_tar1090 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| MDQ | 383 | 22 | 319 | 643 | 0 | 185 | 7079 | 9 | 516 | 6 | 0 | 4 |
-| resto del país | 17074 | 456 | 6387 | 11571 | 0 | 14571 | 0 | 0 | 2286 | 244 | 0 | 996 |
+| MDQ | 423 | 22 | 350 | 643 | 0 | 207 | 7079 | 9 | 552 | 6 | 0 | 4 |
+| resto del país | 19777 | 511 | 6975 | 11571 | 0 | 15820 | 0 | 0 | 2413 | 244 | 0 | 1092 |
 
 Privado en jet o turbohélice ejecutivo analizado como taxi aéreo. Evidencia en el foco: cuántos tienen operador o matrícula que también vuela como no regular.
 
@@ -263,30 +263,31 @@ Privado en jet o turbohélice ejecutivo analizado como taxi aéreo. Evidencia en
 | 2023 | 475 | 47 | 47 |
 | 2024 | 348 | 19 | 19 |
 | 2025 | 316 | 13 | 13 |
-| 2026 | 228 | 228 | 225 |
+| 2026 | 255 | 255 | 252 |
 
 Asientos: cabina publicada (config/cabinas.yaml) contra el p95 de pasajeros observados:
 
 | aerolinea_nombre | aeronave_modelo | publicados | p95_observado | movimientos_pais | con_mas_pax_que_asientos |
 |---|---|---|---|---|---|
-| Aerolíneas Argentinas | Boeing 737-800 | 170.0 | 172.0 | 409905 | 30310 |
-| Aerolíneas Argentinas | Embraer E190 | 96.0 | 95.0 | 385066 | 20150 |
-| Flybondi | Boeing 737-800 | 189.0 | 191.0 | 172882 | 9439 |
-| Aerolíneas Argentinas | Boeing 737 MAX 8 | 170.0 | 173.0 | 117147 | 9546 |
-| American Jet | Embraer ERJ-145 | 50.0 | 50.0 | 5546 | 125 |
-| Andes Líneas Aéreas | Boeing 737-700 | 142.0 | 142.0 | 1404 | 0 |
+| Aerolíneas Argentinas | Boeing 737-800 | 170.0 | 171.0 | 416350 | 30310 |
+| Aerolíneas Argentinas | Embraer E190 | 96.0 | 97.0 | 391763 | 20150 |
+| Flybondi | Boeing 737-800 | 189.0 | 190.0 | 172882 | 9439 |
+| Aerolíneas Argentinas | Boeing 737 MAX 8 | 170.0 | 173.0 | 121154 | 9769 |
+| American Jet | Embraer ERJ-145 | 50.0 | 50.0 | 5636 | 125 |
+| Andes Líneas Aéreas | Boeing 737-700 | 142.0 | 142.0 | 1454 | 0 |
 | Avian (Avianca Argentina) | ATR 72 | 72.0 |  | 677 | 16 |
-| LADE | Embraer ERJ-140 | 44.0 |  | 239 | 0 |
+| LADE | Embraer ERJ-140 | 44.0 |  | 271 | 0 |
 | Fuerza Aérea Argentina | Embraer ERJ-140 | 44.0 |  | 28 | 0 |
 | Flyest S.A. Líneas Aéreas | Bombardier CRJ200 | 50.0 |  | 13 | 0 |
 | Norwegian Argentina | Boeing 737-800 | 189.0 |  | 7 | 0 |
 | JetSMART | Embraer ERJ-145 | 50.0 |  | 3 | 3 |
-| Andes Líneas Aéreas | Embraer ERJ-145 | 50.0 |  | 2 | 1 |
 | Aerolíneas Argentinas | Embraer ERJ-145 | 50.0 |  | 2 | 2 |
+| Sin dato | Bombardier CRJ200 | 50.0 |  | 2 | 0 |
+| Andes Líneas Aéreas | Embraer ERJ-145 | 50.0 |  | 2 | 1 |
 | Aerovias De Mexico - Aeromexico | Embraer ERJ-145 | 50.0 |  | 1 | 0 |
 | Sky Airline | Embraer ERJ-145 | 50.0 |  | 1 | 1 |
-| Flying America | Embraer ERJ-145 | 50.0 |  | 1 | 0 |
 | Bocca Jorge Luis Roque | Bombardier CRJ200 | 50.0 |  | 1 | 0 |
+| Flying America | Embraer ERJ-145 | 50.0 |  | 1 | 0 |
 
 Validación: qué habría dicho la inferencia por pasajeros en los vuelos 2019 del foco cuyo avión se recuperó (ANAC versión anterior o portal municipal):
 
@@ -311,7 +312,7 @@ Mismo origen (SIAC/ANAC): coincidir prueba consistencia de procesamiento, no exa
 | 2023 |  | 4522 |  | 305089 |  | 400325.0 |
 | 2024 |  | 4109 |  | 289341 |  | 364000.0 |
 | 2025 |  | 3958 |  | 296491 |  | 344350.0 |
-| 2026 |  | 2503 |  | 200584 |  | 236314.0 |
+| 2026 |  | 2747 |  | 219211 |  | 258348.0 |
 
 Asientos del vuelo exacto (Yvera, 1 a 1) contra la cabina publicada / p95 que se usaría sin Yvera:
 
@@ -337,7 +338,7 @@ Aplicadas en el foco (vuelos sin aeronave):
 |---|---|
 | Aeronave sin matrícula (2019–2025) | 9988 |
 | Operador sin matrícula (2019–2025) | 20536 |
-| Origen/destino en lugar apto denunciado (sin coordenadas) | 266 |
+| Origen/destino en lugar apto denunciado (sin coordenadas) | 287 |
 | Pasajeros sin dato | 0 |
 
 Muestra (foco, 2 por segmento): operador sin dato y sin matrícula:

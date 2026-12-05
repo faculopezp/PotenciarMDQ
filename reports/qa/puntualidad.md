@@ -30,25 +30,25 @@ Operados = no cancelados. ANAC cuenta despegues y aterrizajes de línea.
 | 2026 | 7 | 101 | 85 | 101 | 84 | 8494 | 8425 | 0.8 | 8428 | 8260 | 2.0 |
 | 2026 | 8 | 88 | 79 | 89 | 79 | 7599 | 7614 | -0.2 | 7637 | 7417 | 3.0 |
 | 2026 | 9 | 94 | 84 | 93 | 83 | 8778 | 8761 | 0.2 | 8623 | 8729 | -1.2 |
-| 2026 | 10 | 107 |  | 106 |  | 9351 |  |  | 9667 |  |  |
-| 2026 | 11 | 73 |  | 74 |  | 6833 |  |  | 7175 |  |  |
+| 2026 | 10 | 107 | 95 | 106 | 95 | 9351 | 9083 | 3.0 | 9667 | 9459 | 2.2 |
+| 2026 | 11 | 110 |  | 111 |  | 10829 |  |  | 11404 |  |  |
+| 2026 | 12 | 24 |  | 23 |  | 2098 |  |  | 2209 |  |  |
 
 ## 2. Estados informados
 
 | movimiento | estado | cancelado | vuelos | con_horario_real |
 |---|---|---|---|---|
-| llegada | Aterrizado | False | 1764 | 1764 |
-| llegada |  | False | 39 | 0 |
-| llegada | Cancelado | True | 24 | 0 |
+| llegada | Aterrizado | False | 1823 | 1823 |
+| llegada |  | False | 41 | 0 |
+| llegada | Cancelado | True | 25 | 0 |
 | llegada | Consulte Cía. | False | 2 | 0 |
 | llegada | Reprogramado | False | 1 | 0 |
-| llegada | Estima | False | 1 | 0 |
-| salida | Despegado | False | 2913 | 2913 |
-| salida | Cancelado | True | 74 | 0 |
-| salida | En Horario | False | 26 | 0 |
+| salida | Despegado | False | 2972 | 2972 |
+| salida | Cancelado | True | 75 | 0 |
+| salida | En Horario | False | 27 | 0 |
 | salida |  | False | 24 | 0 |
+| salida | Pre Embarque | False | 2 | 0 |
 | salida | Reprogramado | False | 1 | 0 |
-| salida | Pre Embarque | False | 1 | 0 |
 | salida | Demorado | False | 1 | 0 |
 | salida | Consulte Cía. | False | 1 | 0 |
 | salida | NO OPERA | True | 1 | 0 |
@@ -58,7 +58,8 @@ Operados = no cancelados. ANAC cuenta despegues y aterrizajes de línea.
 | movimiento | programado | matricula | vuelos |
 |---|---|---|---|
 | salida | 2025-05-27 18:45:00 | LVCID | AEROLINEAS ARGENTINAS AR 1607 · AEROLINEAS ARGENTINAS AR 1607 |
-| salida | 2026-04-11 21:30:00 | LVKFW | ANDES LINEAS AEREAS O4 902 · ANDES LINEAS AEREAS O4 901 |
+| salida | 2026-04-11 21:30:00 | LVKFW | ANDES LINEAS AEREAS O4 901 · ANDES LINEAS AEREAS O4 902 |
+| salida | 2026-12-03 16:40:00 | T99 | LADE 5U 505 · LADE 5U 505 |
 
 ## 4. Demoras extremas (más de 6 horas o adelantos de más de 1 hora)
 

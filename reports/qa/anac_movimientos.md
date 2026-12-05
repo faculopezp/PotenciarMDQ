@@ -4,14 +4,14 @@
 
 | source_file | filas | pct_fecha_null | pct_hora_null | pct_pax_null | pct_aeronave_null | pct_con_matricula | pct_provisorio | desde | hasta |
 |---|---|---|---|---|---|---|---|---|---|
-| 20261120_201912-informe-ministerio-actualizado-dic-final.csv | 580697 | 0.0 | 0.0 | 0.0 | 98.78 | 0.0 | 0.0 | 2019-01-01 | 2019-12-31 |
-| 20261120_202012-informe-ministerio-actualizado-dic-final.csv | 212726 | 0.0 | 0.0 | 0.0 | 85.3 | 0.0 | 0.0 | 2019-12-31 | 2020-12-31 |
-| 20261120_202112-informe-ministerio-actualizado-dic-final.csv | 329781 | 0.0 | 0.0 | 0.0 | 14.04 | 0.0 | 0.0 | 2020-12-31 | 2021-12-31 |
-| 20261120_202212-informe-ministerio-actualizado-dic-final.csv | 477903 | 0.0 | 0.0 | 0.0 | 15.27 | 0.0 | 0.0 | 2021-12-31 | 2022-12-31 |
-| 20261120_202312-informe-ministerio-actualizado-dic.csv | 557152 | 0.0 | 0.0 | 0.0 | 15.62 | 0.0 | 0.0 | 2022-12-31 | 2023-12-31 |
-| 20261120_202412-informe-ministerio-actualizado-dic-final.csv | 578602 | 0.0 | 0.0 | 0.0 | 17.0 | 0.0 | 0.0 | 2023-12-31 | 2024-12-31 |
-| 20261120_202512-informe-ministerio-actualizado-dic-final.csv | 597784 | 0.0 | 0.0 | 0.0 | 22.72 | 0.0 | 0.0 | 2024-12-31 | 2025-12-31 |
-| 20261120_202609-informe-ministerio-vf-matricula.csv | 419262 | 0.0 | 0.0 | 0.0 | 25.99 | 100.0 | 21.99 | 2025-12-31 | 2026-09-30 |
+| 20261205_201912-informe-ministerio-actualizado-dic-final.csv | 580697 | 0.0 | 0.0 | 0.0 | 98.78 | 0.0 | 0.0 | 2019-01-01 | 2019-12-31 |
+| 20261205_202012-informe-ministerio-actualizado-dic-final.csv | 212726 | 0.0 | 0.0 | 0.0 | 85.3 | 0.0 | 0.0 | 2019-12-31 | 2020-12-31 |
+| 20261205_202112-informe-ministerio-actualizado-dic-final.csv | 329781 | 0.0 | 0.0 | 0.0 | 14.04 | 0.0 | 0.0 | 2020-12-31 | 2021-12-31 |
+| 20261205_202212-informe-ministerio-actualizado-dic-final.csv | 477903 | 0.0 | 0.0 | 0.0 | 15.27 | 0.0 | 0.0 | 2021-12-31 | 2022-12-31 |
+| 20261205_202312-informe-ministerio-actualizado-dic.csv | 557152 | 0.0 | 0.0 | 0.0 | 15.62 | 0.0 | 0.0 | 2022-12-31 | 2023-12-31 |
+| 20261205_202412-informe-ministerio-actualizado-dic-final.csv | 578602 | 0.0 | 0.0 | 0.0 | 17.0 | 0.0 | 0.0 | 2023-12-31 | 2024-12-31 |
+| 20261205_202512-informe-ministerio-actualizado-dic-final.csv | 597784 | 0.0 | 0.0 | 0.0 | 22.72 | 0.0 | 0.0 | 2024-12-31 | 2025-12-31 |
+| 20261205_202610-informe-ministerio-vf-actualiz.csv | 463994 | 0.0 | 0.0 | 0.0 | 26.16 | 100.0 | 19.69 | 2025-12-31 | 2026-10-31 |
 
 ## Valores fuera de vocabulario: `clasificacion_vuelo`
 
@@ -35,21 +35,21 @@
 
 | clase_vuelo | es_comercial | filas |
 |---|---|---|
-| regular | True | 2122252 |
-| vuelo_privado_con_matricula_nacional | False | 542059 |
-| vuelo_escuela | False | 505222 |
-| no_regular | True | 300365 |
-| vuelo_oficial_nacional | False | 209269 |
-| vuelo_privado_con_matricula_extranjera | False | 30633 |
-| vuelo_de_adiestramiento | False | 27978 |
-| trabajo_aereo | False | 12788 |
-| vuelo_oficial_extranjero | False | 3341 |
+| regular | True | 2151719 |
+| vuelo_privado_con_matricula_nacional | False | 546124 |
+| vuelo_escuela | False | 510277 |
+| no_regular | True | 304063 |
+| vuelo_oficial_nacional | False | 211024 |
+| vuelo_privado_con_matricula_extranjera | False | 30996 |
+| vuelo_de_adiestramiento | False | 28235 |
+| trabajo_aereo | False | 12801 |
+| vuelo_oficial_extranjero | False | 3400 |
 
 ## Duplicados exactos
 
 | filas_duplicadas |
 |---|
-| 8142 |
+| 8143 |
 
 ## Correcciones de aeropuerto aplicadas
 
@@ -61,7 +61,7 @@
 
 | pct_aeronave_otro | pct_aerolinea_sin_regla | pct_sin_distancia | pct_sin_asientos |
 |---|---|---|---|
-| 0.13 | 7.63 | 0.9 | 43.1 |
+| 0.13 | 7.65 | 0.91 | 43.04 |
 
 ## Aeronaves sin clasificar (top 25 → ampliar config/aeronaves.yaml)
 
@@ -70,15 +70,15 @@
 | AIB-A-330-223 | 1515 |
 | LBG-SH2 | 511 |
 | CE-C-501 | 457 |
-| BE-B-36-TC | 416 |
-| BE-V-35-B | 403 |
+| BE-B-36-TC | 422 |
+| BE-V-35-B | 408 |
 | ER-415-CD | 351 |
 | BE-E55 | 314 |
-| AVA-A-1 | 309 |
-| HAF-HA-420 | 291 |
+| AVA-A-1 | 313 |
+| HAF-HA-420 | 292 |
 | BE-G36 | 290 |
 | MC-BO-105-CBS | 282 |
-| CE-C-337-G | 268 |
+| CE-C-337-G | 274 |
 | BE-DUKE B-60 | 241 |
 | CC-LY | 224 |
 | BE-65-B-80 | 215 |
@@ -86,40 +86,40 @@
 | RW-100-150 | 206 |
 | RQ-RANQUEL | 191 |
 | II-ARAVA 102 | 188 |
+| AGW-AW 109SP | 171 |
 | I.A-1124 | 165 |
-| AGW-AW 109SP | 165 |
-| CE-T-303 | 153 |
+| CE-T-303 | 155 |
 | BE-M-35 | 151 |
+| ARH-EC 130 B4 | 150 |
 | BE-D-95-A | 144 |
-| ARH-EC 130 B4 | 142 |
 
 ## Códigos sin coordenadas (top 25 → revisar dim_aeropuerto)
 
 | origen_destino | movimientos | clasificacion | segmento | aeropuerto_que_lo_informa |
 |---|---|---|---|---|
-| 2278 | 11069 | internacional | privado | SAL |
-| 3073 | 4193 | internacional | charter_linea | SAL |
-| 2976 | 3794 | internacional | taxi_aereo | SAL |
-| 3017 | 3696 | internacional | taxi_aereo | SAL |
-| RAT | 2615 | cabotaje | charter_linea | SAL |
-| 2324 | 1729 | internacional | oficial | POS |
-| 2463 | 943 | internacional | privado | POS |
+| 2278 | 11291 | internacional | privado | SAL |
+| 3073 | 4281 | internacional | charter_linea | SAL |
+| 2976 | 3844 | internacional | taxi_aereo | SAL |
+| 3017 | 3744 | internacional | taxi_aereo | SAL |
+| RAT | 2657 | cabotaje | charter_linea | SAL |
+| 2324 | 1741 | internacional | oficial | POS |
+| 2463 | 961 | internacional | privado | POS |
 | 2870 | 866 | internacional | privado | FDO |
-| BGI | 611 | cabotaje | privado | FDO |
-| SLA | 587 | cabotaje | privado | ROS |
-| HAL | 514 | cabotaje | privado | FDO |
+| BGI | 620 | cabotaje | privado | FDO |
+| SLA | 588 | cabotaje | privado | ROS |
+| HAL | 525 | cabotaje | privado | FDO |
+| MLE | 503 | cabotaje | privado | ROS |
 | HNR | 500 | cabotaje | taxi_aereo | GRA |
-| MLE | 486 | cabotaje | privado | ROS |
 | HOP | 415 | cabotaje | oficial | PAL |
 | 2417 | 413 | internacional | taxi_aereo | FDO |
 | 2999 | 410 | internacional | privado | FDO |
-| 2341 | 406 | internacional | oficial | PAR |
+| 2341 | 408 | internacional | oficial | PAR |
 | 2628 | 402 | internacional | taxi_aereo | FDO |
-| 2855 | 381 | internacional | taxi_aereo | FDO |
-| 2666 | 371 | internacional | privado | FDO |
-| 2346 | 339 | internacional | privado | FDO |
-| 3075 | 334 | internacional | privado | SAL |
-| 2489 | 319 | internacional | oficial | SIS |
+| 2855 | 384 | internacional | taxi_aereo | FDO |
+| 2666 | 373 | internacional | privado | FDO |
+| 3075 | 344 | internacional | privado | SAL |
+| 2346 | 341 | internacional | privado | FDO |
+| 2489 | 322 | internacional | oficial | SIS |
 | 2682 | 315 | internacional | oficial | SVO |
 | 2634 | 312 | internacional | privado | SAL |
 
@@ -127,11 +127,11 @@
 
 | fuente | codigos | movimientos | movimientos_foco |
 |---|---|---|---|
-| ourairports_local | 694 | 3045465 | 46896 |
-| ourairports_oaci | 604 | 649834 | 609 |
-| lad_sin_coordenadas | 663 | 48193 | 266 |
-| sin_resolver | 161 | 7850 | 216 |
-| anac | 18 | 2562 | 148 |
+| ourairports_local | 694 | 3080274 | 47293 |
+| ourairports_oaci | 609 | 659004 | 614 |
+| lad_sin_coordenadas | 665 | 48816 | 287 |
+| sin_resolver | 162 | 7970 | 216 |
+| anac | 18 | 2572 | 148 |
 
 ## Lista ANAC vs OurAirports (mismo código, distancia > 5 km)
 
@@ -165,45 +165,45 @@
 
 | tramos | despegues_cabotaje | pct_emparejado |
 |---|---|---|
-| 775812 | 915317 | 84.8 |
+| 786630 | 927367 | 84.8 |
 
 ## Rotaciones: método por matrícula vs por modelo
 
 | aeropuerto | metodo_emparejamiento | tipo_rotacion | n | mediana_min |
 |---|---|---|---|---|
-| BAR | matricula | escala_larga | 198 | 163.5 |
-| BAR | matricula | pernocte | 94 | 1040.5 |
-| BAR | matricula | rotacion | 4192 | 68.0 |
+| BAR | matricula | escala_larga | 214 | 165.0 |
+| BAR | matricula | pernocte | 108 | 997.5 |
+| BAR | matricula | rotacion | 4627 | 68.0 |
 | BAR | modelo | escala_larga | 834 | 148.0 |
 | BAR | modelo | pernocte | 369 | 926.0 |
 | BAR | modelo | rotacion | 31325 | 64.0 |
-| BCA | matricula | escala_larga | 75 | 213.0 |
-| BCA | matricula | pernocte | 31 | 1130.0 |
-| BCA | matricula | rotacion | 1200 | 48.0 |
+| BCA | matricula | escala_larga | 82 | 194.5 |
+| BCA | matricula | pernocte | 35 | 1140.0 |
+| BCA | matricula | rotacion | 1330 | 48.0 |
 | BCA | modelo | escala_larga | 130 | 186.5 |
 | BCA | modelo | pernocte | 281 | 605.0 |
 | BCA | modelo | rotacion | 5117 | 52.0 |
-| DOZ | matricula | escala_larga | 148 | 200.0 |
-| DOZ | matricula | pernocte | 338 | 638.5 |
-| DOZ | matricula | rotacion | 3965 | 61.0 |
+| DOZ | matricula | escala_larga | 171 | 198.0 |
+| DOZ | matricula | pernocte | 380 | 632.5 |
+| DOZ | matricula | rotacion | 4428 | 61.0 |
 | DOZ | modelo | escala_larga | 558 | 190.0 |
 | DOZ | modelo | pernocte | 921 | 613.0 |
 | DOZ | modelo | rotacion | 26719 | 57.0 |
-| MDP | matricula | escala_larga | 282 | 234.0 |
-| MDP | matricula | pernocte | 127 | 1148.0 |
-| MDP | matricula | rotacion | 1458 | 51.0 |
+| MDP | matricula | escala_larga | 305 | 236.0 |
+| MDP | matricula | pernocte | 139 | 1170.0 |
+| MDP | matricula | rotacion | 1588 | 51.0 |
 | MDP | modelo | escala_larga | 471 | 218.0 |
 | MDP | modelo | pernocte | 467 | 549.0 |
 | MDP | modelo | rotacion | 9300 | 50.0 |
-| NEU | matricula | escala_larga | 298 | 211.0 |
-| NEU | matricula | pernocte | 780 | 995.0 |
-| NEU | matricula | rotacion | 3713 | 53.0 |
+| NEU | matricula | escala_larga | 331 | 218.0 |
+| NEU | matricula | pernocte | 875 | 1001.0 |
+| NEU | matricula | rotacion | 4165 | 53.0 |
 | NEU | modelo | escala_larga | 515 | 247.0 |
 | NEU | modelo | pernocte | 1250 | 1025.5 |
 | NEU | modelo | rotacion | 18578 | 53.0 |
-| SAL | matricula | escala_larga | 242 | 161.5 |
-| SAL | matricula | pernocte | 1125 | 1118.0 |
-| SAL | matricula | rotacion | 4120 | 56.0 |
+| SAL | matricula | escala_larga | 283 | 162.0 |
+| SAL | matricula | pernocte | 1244 | 1117.0 |
+| SAL | matricula | rotacion | 4578 | 57.0 |
 | SAL | modelo | escala_larga | 546 | 149.0 |
 | SAL | modelo | pernocte | 2667 | 1103.0 |
 | SAL | modelo | rotacion | 22396 | 57.0 |
@@ -260,12 +260,12 @@
 | 2025 | instruccion | 550 | 0 | 0 | 0 | 0 |
 | 2025 | charter_linea | 103 | 66 | 0 | 15 | 51 |
 | 2025 | trabajo_aereo | 2 | 0 | 0 | 0 | 0 |
-| 2026 | linea_regular | 1942 | 10 | 0 | 1 | 9 |
-| 2026 | oficial | 794 | 211 | 0 | 7 | 204 |
-| 2026 | privado | 792 | 41 | 0 | 0 | 41 |
-| 2026 | taxi_aereo | 540 | 21 | 0 | 0 | 21 |
-| 2026 | instruccion | 309 | 0 | 0 | 0 | 0 |
-| 2026 | charter_linea | 78 | 12 | 0 | 0 | 12 |
+| 2026 | linea_regular | 2127 | 11 | 0 | 1 | 10 |
+| 2026 | oficial | 889 | 249 | 0 | 9 | 240 |
+| 2026 | privado | 842 | 48 | 0 | 0 | 48 |
+| 2026 | taxi_aereo | 611 | 23 | 0 | 0 | 23 |
+| 2026 | instruccion | 326 | 0 | 0 | 0 | 0 |
+| 2026 | charter_linea | 83 | 12 | 0 | 0 | 12 |
 
 ## Meses sin movimientos en el foco
 
