@@ -1,632 +1,1317 @@
 [
  {
-  "etapa": "acerca",
+  "etapa": "dataset_conectividad-terrestre-interurbana",
   "method": "GET",
-  "url": "https://failbondi.fail/acerca",
+  "url": "https://datos.yvera.gob.ar/dataset/conectividad-terrestre-interurbana",
+  "status": 403,
+  "type": "document",
+  "content_type": "text/html; charset=UTF-8",
+  "post_data": null,
+  "guardado": "dataset_conectividad-terrestre-interurbana___dataset_conectividad-terrestre-interurbana"
+ },
+ {
+  "etapa": "dataset_conectividad-terrestre-interurbana",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/styles/cf.errors.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "dataset_conectividad-terrestre-interurbana___cdn-cgi_styles_cf.errors.css"
+ },
+ {
+  "etapa": "dataset_conectividad-terrestre-interurbana",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/images/cf-no-screenshot-error.png",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png",
+  "post_data": null
+ },
+ {
+  "etapa": "dataset_conectividad-terrestre-interurbana",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/images/browser-bar.png?1376755637",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png",
+  "post_data": null
+ },
+ {
+  "etapa": "dataset_conectividad-terrestre-interurbana",
+  "method": "GET",
+  "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript;charset=UTF-8",
+  "post_data": null,
+  "guardado": "dataset_conectividad-terrestre-interurbana___beacon.min.js_vce701823e78c4301a35b7e07294d87301792088814092"
+ },
+ {
+  "etapa": "dataset_conectividad-terrestre-interurbana",
+  "method": "POST",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/rum?",
+  "status": 204,
+  "type": "xhr",
+  "content_type": "text/plain",
+  "post_data": "{\"startTime\":1796855812688,\"pageloadId\":\"2fb60bc3-444b-4bd1-ba77-de7538a6681a\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://datos.yvera.gob.ar/dataset/conectividad-terrestre-interurbana\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"159\",\"bv\":\"159\"},\"memory\":{\"totalJSHeapSize\":10000000,\"usedJSHeapSize\":10000000,\"jsHeapSizeLimit\":3760000000},\"firstPaint\":0,\"firstContentfulPaint\":0,\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":2,\"domainLookupEnd\":3,\"connectStart\":3,\"connectEnd\":41,\"secureConnectionStart\":12,\"requestStart\":41,\"responseStart\":70,\"responseEnd\":71,\"domInteractive\":122,\"domComplete\":145,\"loadEventStart\":145,\"loadEventEnd\":145,\"finalResponseHeadersStart\":70,\"firstInterimResponseStart\":0,\"transferSize\":2389,\"decodedBodySize\":4913},\"siteToken\":\"392d16e0c23d4b0d96de8224a0c913d3\",\"st\":2}",
+  "guardado": "dataset_conectividad-terrestre-interurbana___cdn-cgi_rum"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/dataset/conectividad-terrestre-interurbana",
+  "status": 403,
+  "type": "document",
+  "content_type": "text/html; charset=UTF-8",
+  "post_data": null,
+  "guardado": "consulta_0226___dataset_conectividad-terrestre-interurbana"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript;charset=UTF-8",
+  "post_data": null,
+  "guardado": "consulta_0226___beacon.min.js_vce701823e78c4301a35b7e07294d87301792088814092"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/styles/cf.errors.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___cdn-cgi_styles_cf.errors.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/images/cf-no-screenshot-error.png",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/images/browser-bar.png?1376755637",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "POST",
+  "url": "https://datos.yvera.gob.ar/cdn-cgi/rum?",
+  "status": 204,
+  "type": "xhr",
+  "content_type": "text/plain",
+  "post_data": "{\"startTime\":1796855840406,\"pageloadId\":\"4a75d804-55f2-47cc-ba8e-8a2d91c98094\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://datos.yvera.gob.ar/dataset/conectividad-terrestre-interurbana\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"159\",\"bv\":\"159\"},\"memory\":{\"totalJSHeapSize\":10000000,\"usedJSHeapSize\":10000000,\"jsHeapSizeLimit\":3760000000},\"firstPaint\":0,\"firstContentfulPaint\":0,\"timingsV2\":{\"nextHopProtocol\":\"h3\",\"domainLookupStart\":1,\"domainLookupEnd\":1,\"connectStart\":1,\"connectEnd\":1,\"secureConnectionStart\":1,\"requestStart\":1,\"responseStart\":42,\"responseEnd\":42,\"domInteractive\":104,\"domComplete\":132,\"loadEventStart\":132,\"loadEventEnd\":133,\"finalResponseHeadersStart\":42,\"firstInterimResponseStart\":0,\"transferSize\":2387,\"decodedBodySize\":4913},\"siteToken\":\"392d16e0c23d4b0d96de8224a0c913d3\",\"st\":2}",
+  "guardado": "consulta_0226___cdn-cgi_rum"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/transporte/cnrt/estadisticas-ferroviarias",
   "status": 200,
   "type": "document",
-  "content_type": "text/html",
+  "content_type": "text/html; charset=utf-8",
   "post_data": null,
-  "guardado": "acerca___acerca"
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___transporte_cnrt_estadisticas-ferroviarias"
  },
  {
-  "etapa": "acerca",
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
   "method": "GET",
-  "url": "https://failbondi.fail/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "application/javascript",
-  "post_data": null,
-  "guardado": "acerca___cdn-cgi_scripts_5c5dd728_cloudflare-static_email-decode.min.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/svelte-head.CWgiuA-e.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_svelte-head.CWgiuA-e.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/entry/app.Ddrg6ap6.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_entry_app.Ddrg6ap6.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/twitter-card.D6cU9UhA.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_twitter-card.D6cU9UhA.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/0.sLNiPhyU.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_nodes_0.sLNiPhyU.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/entry.Csn-TgBM.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_entry.Csn-TgBM.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/legacy.CaDdV04V.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_legacy.CaDdV04V.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/this.3O_fRTEM.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_this.3O_fRTEM.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/attributes.Cdoa6Xkk.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_attributes.Cdoa6Xkk.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/props.BhKx9rAc.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_props.BhKx9rAc.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/render.WPOn1qXf.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_render.WPOn1qXf.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/assets/0.nbuEj4wu.css",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/ctools/css/ctools.css?tp4hat",
   "status": 200,
   "type": "stylesheet",
   "content_type": "text/css",
   "post_data": null,
-  "guardado": "acerca____app_immutable_assets_0.nbuEj4wu.css"
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_ctools_css_ctools.css"
  },
  {
-  "etapa": "acerca",
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/runtime.BVg55-zi.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_runtime.BVg55-zi.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/entry/start.DlVELbDv.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_entry_start.DlVELbDv.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/3.CWhTJFOR.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_nodes_3.CWhTJFOR.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/disclose-version.BKIpyz32.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_disclose-version.BKIpyz32.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/lifecycle.Dhrqs-NG.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_lifecycle.Dhrqs-NG.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/stores.DgSmSITM.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_stores.DgSmSITM.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/footer.irhuIVsV.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_chunks_footer.irhuIVsV.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/1.CcBzkYI8.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "acerca____app_immutable_nodes_1.CcBzkYI8.js"
- },
- {
-  "etapa": "acerca",
-  "method": "GET",
-  "url": "https://us-assets.i.posthog.com/array/phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk/config.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "application/javascript",
-  "post_data": null,
-  "guardado": "acerca___array_phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk_config.js"
- },
- {
-  "etapa": "acerca",
-  "method": "POST",
-  "url": "https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143886580&ver=1.215.3&compression=base64",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "data=eyJ0b2tlbiI6InBoY19yWnBWbzFmT1padXRJVEJkNGlBWFJiR3U0WnBuZzB5N2xwT1VnazlGaXprIiwiZGlzdGluY3RfaWQiOiIwMWExN2ZiNC01MmYyLTc0Y2YtYTk4NS1iMTdiZjU5ODg0YTUiLCJncm91cHMiOnt9fQ%3D%3D",
-  "guardado": "acerca___decide_"
- },
- {
-  "etapa": "acerca",
-  "method": "POST",
-  "url": "https://o4508549255266304.ingest.us.sentry.io/api/4508570755465216/envelope/?sentry_version=7&sentry_key=2b0f8d068605d79a5cdb9e3f5ac0af06&sentry_client=sentry.javascript.sveltekit%2F8.47.0",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "{\"sent_at\":\"2026-10-27T23:31:26.537Z\",\"sdk\":{\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"7517299c0d5945a69d16f9a212d760cc\",\"init\":true,\"started\":\"2026-10-27T23:31:26.537Z\",\"timestamp\":\"2026-10-27T23:31:26.537Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"environment\":\"production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36\"}}",
-  "guardado": "acerca___api_4508570755465216_envelope_"
- },
- {
-  "etapa": "acerca",
-  "method": "POST",
-  "url": "https://o4508549255266304.ingest.us.sentry.io/api/4508570755465216/envelope/?sentry_version=7&sentry_key=2b0f8d068605d79a5cdb9e3f5ac0af06&sentry_client=sentry.javascript.sveltekit%2F8.47.0",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "{\"event_id\":\"43c249086232441fa7ab05a6c135bcb8\",\"sent_at\":\"2026-10-27T23:31:27.654Z\",\"sdk\":{\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\"},\"trace\":{\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"public_key\":\"2b0f8d068605d79a5cdb9e3f5ac0af06\",\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"sample_rate\":\"1\",\"transaction\":\"GET /acerca\",\"sampled\":\"true\"}}\n{\"type\":\"transaction\"}\n{\"contexts\":{\"trace\":{\"parent_span_id\":\"ccc31e29040c960b\",\"span_id\":\"b6630b7126caed4f\",\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"data\":{\"sentry.origin\":\"auto.pageload.sveltekit\",\"sentry.op\":\"pageload\",\"sentry.source\":\"route\",\"sentry.sample_rate\":1,\"effectiveConnectionType\":\"4g\",\"deviceMemory\":\"16 GB\",\"hardwareConcurrency\":\"4\",\"performance.timeOrigin\":1793143885.982,\"performance.activationStart\":0,\"lcp.element\":\"div.prose.prose-neutral.dark:prose-invert.max-w-[600px].mx-auto.p-4 > p\",\"lcp.loadTime\":0,\"lcp.renderTime\":428,\"lcp.size\":73884,\"sentry.idle_span_finish_reason\":\"idleTimeout\"},\"op\":\"pageload\",\"origin\":\"auto.pageload.sveltekit\"}},\"spans\":[{\"data\":{\"sentry.origin\":\"auto.http.browser\",\"sentry.op\":\"http.client\",\"url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143886580&ver=1.215.3&compression=base64\",\"type\":\"fetch\",\"http.method\":\"POST\",\"http.url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143886580&ver=1.215.3&compression=base64\",\"server.address\":\"us.i.posthog.com\",\"http.response.status_code\":200,\"network.protocol.version\":\"unknown\",\"network.protocol.name\":\"\",\"http.request.redirect_start\":1793143885.982,\"http.request.fetch_start\":1793143886.5822,\"http.request.domain_lookup_start\":1793143885.982,\"http.request.domain_lookup_end\":1793143885.982,\"http.request.connect_start\":1793143885.982,\"http.request.secure_connection_start\":1793143885.982,\"http.request.connection_end\":1793143885.982,\"http.request.request_start\":1793143885.982,\"http.request.response_start\":1793143885.982,\"http.request.response_end\":1793143886.6388001},\"description\":\"POST https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143886580&ver=1.215.3&compression=base64\",\"op\":\"http.client\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"907c3f9dc9446d5c\",\"start_timestamp\":1793143886.5822,\"status\":\"ok\",\"timestamp\":1793143886.64,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.http.browser\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.domContentLoadedEvent\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.domContentLoadedEvent\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9bbeda158ef2ba95\",\"start_timestamp\":1793143886.4026,\"timestamp\":1793143886.4026,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.loadEvent\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.loadEvent\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"a9b31253ed4760f4\",\"start_timestamp\":1793143886.4027002,\"timestamp\":1793143886.4027002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.connect\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.connect\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"92360f5e56bd486d\",\"start_timestamp\":1793143885.9844,\"timestamp\":1793143886.2369,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.TLS/SSL\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.TLS/SSL\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"855b97b7b51d6237\",\"start_timestamp\":1793143885.9864001,\"timestamp\":1793143886.2369,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.cache\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.cache\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9506a137be5c026d\",\"start_timestamp\":1793143885.9824002,\"timestamp\":1793143885.9834,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.DNS\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.DNS\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9dd1b0fc148dfcea\",\"start_timestamp\":1793143885.9834,\"timestamp\":1793143885.9844,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.request\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.request\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"83f76ccfdd1f0a83\",\"start_timestamp\":1793143886.2371001,\"timestamp\":1793143886.288,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.response\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.response\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b5c2c57128ba7b72\",\"start_timestamp\":1793143886.2870002,\"timestamp\":1793143886.288,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.link\",\"http.response_transfer_size\":8739,\"http.response_content_length\":8439,\"http.decoded_response_content_length\":57351,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/assets/0.nbuEj4wu.css\",\"op\":\"resource.link\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"a05e88c1062c7a40\",\"start_timestamp\":1793143886.2925,\"timestamp\":1793143886.3575,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":519,\"http.response_content_length\":219,\"http.decoded_response_content_length\":381,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/entry/start.DlVELbDv.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"beccdb5a82fe7e94\",\"start_timestamp\":1793143886.295,\"timestamp\":1793143886.3661,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":12083,\"http.response_content_length\":11783,\"http.decoded_response_content_length\":32995,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/entry.Csn-TgBM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"81b50d9332be4093\",\"start_timestamp\":1793143886.2951002,\"timestamp\":1793143886.3506002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":38191,\"http.response_content_length\":37891,\"http.decoded_response_content_length\":123117,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/entry/app.Ddrg6ap6.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9cd049b0fd4b6af1\",\"start_timestamp\":1793143886.2952,\"timestamp\":1793143886.3354,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":5512,\"http.response_content_length\":5212,\"http.decoded_response_content_length\":14365,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/runtime.BVg55-zi.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9d5713ec5d66272f\",\"start_timestamp\":1793143886.2952,\"timestamp\":1793143886.3608,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1918,\"http.response_content_length\":1618,\"http.decoded_response_content_length\":3725,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/disclose-version.BKIpyz32.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b1203692876d9933\",\"start_timestamp\":1793143886.2953,\"timestamp\":1793143886.4739,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":830,\"http.response_content_length\":530,\"http.decoded_response_content_length\":1111,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/stores.DgSmSITM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9ba74bef06beae32\",\"start_timestamp\":1793143886.2954001,\"timestamp\":1793143886.5223002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1327,\"http.response_content_length\":1027,\"http.decoded_response_content_length\":2042,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/render.WPOn1qXf.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"8660f8e4f9fe2234\",\"start_timestamp\":1793143886.2955,\"timestamp\":1793143886.3562,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1005,\"http.response_content_length\":705,\"http.decoded_response_content_length\":1549,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/svelte-head.CWgiuA-e.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"96f5f6866832e618\",\"start_timestamp\":1793143886.2956002,\"timestamp\":1793143886.3393002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":2526,\"http.response_content_length\":2226,\"http.decoded_response_content_length\":5469,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/props.BhKx9rAc.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"8b704f5efda4c310\",\"start_timestamp\":1793143886.2957,\"timestamp\":1793143886.3525,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":649,\"http.response_content_length\":349,\"http.decoded_response_content_length\":638,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/this.3O_fRTEM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b58ab94ed3f0eb0a\",\"start_timestamp\":1793143886.2958002,\"timestamp\":1793143886.3515003,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":51295,\"http.response_content_length\":50995,\"http.decoded_response_content_length\":185444,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/0.sLNiPhyU.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"a79dd4ba7f191d00\",\"start_timestamp\":1793143886.2959,\"timestamp\":1793143886.3387,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":513,\"http.response_content_length\":213,\"http.decoded_response_content_length\":361,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/legacy.CaDdV04V.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"9e89f9a698dba16c\",\"start_timestamp\":1793143886.296,\"timestamp\":1793143886.3511,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1563,\"http.response_content_length\":1263,\"http.decoded_response_content_length\":3670,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/3.CWhTJFOR.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b7705a2e3f147b3c\",\"start_timestamp\":1793143886.296,\"timestamp\":1793143886.3702,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1667,\"http.response_content_length\":1367,\"http.decoded_response_content_length\":3125,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/attributes.Cdoa6Xkk.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"98e10d0eb36cf601\",\"start_timestamp\":1793143886.2961001,\"timestamp\":1793143886.3520002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":535,\"http.response_content_length\":235,\"http.decoded_response_content_length\":403,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/twitter-card.D6cU9UhA.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"98fe2d86b826d77e\",\"start_timestamp\":1793143886.2962,\"timestamp\":1793143886.3441,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":1975,\"http.response_content_length\":1675,\"http.decoded_response_content_length\":4336,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/footer.irhuIVsV.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b6fbe8f13a5fdea8\",\"start_timestamp\":1793143886.2963002,\"timestamp\":1793143886.5230002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":762,\"http.response_content_length\":462,\"http.decoded_response_content_length\":844,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/lifecycle.Dhrqs-NG.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"97a2f3de774a858c\",\"start_timestamp\":1793143886.2964,\"timestamp\":1793143886.5007,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":961,\"http.response_content_length\":661,\"http.decoded_response_content_length\":1239,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b71b8bfe2a1daae5\",\"start_timestamp\":1793143886.2971,\"timestamp\":1793143886.3213,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"paint\"},\"description\":\"first-paint\",\"op\":\"paint\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"8c24343137539994\",\"start_timestamp\":1793143886.41,\"timestamp\":1793143886.41,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"paint\"},\"description\":\"first-contentful-paint\",\"op\":\"paint\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"bb4fc96b66b44f42\",\"start_timestamp\":1793143886.41,\"timestamp\":1793143886.41,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"mark\"},\"description\":\"sentry-tracing-init\",\"op\":\"mark\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"af35275c65076253\",\"start_timestamp\":1793143886.5289001,\"timestamp\":1793143886.5289001,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":846,\"http.response_content_length\":546,\"http.decoded_response_content_length\":1152,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/1.CcBzkYI8.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"ba8f995a586f0a59\",\"start_timestamp\":1793143886.5428002,\"timestamp\":1793143886.5749002,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":0,\"http.decoded_response_content_length\":0,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"us-assets.i.posthog.com\",\"url.same_origin\":false},\"description\":\"https://us-assets.i.posthog.com/array/phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk/config.js\",\"op\":\"resource.script\",\"parent_span_id\":\"b6630b7126caed4f\",\"span_id\":\"b684a7e7479a70e1\",\"start_timestamp\":1793143886.5795002,\"timestamp\":1793143886.6298,\"trace_id\":\"1f398bafc6cc43bb56afef1e2342a166\",\"origin\":\"auto.resource.browser.metrics\"}],\"start_timestamp\":1793143885.9824002,\"timestamp\":1793143886.64,\"transaction\":\"/acerca\",\"type\":\"transaction\",\"transaction_info\":{\"source\":\"route\"},\"measurements\":{\"lcp\":{\"value\":428,\"unit\":\"millisecond\"},\"ttfb\":{\"value\":305,\"unit\":\"millisecond\"},\"fp\":{\"value\":428,\"unit\":\"millisecond\"},\"fcp\":{\"value\":428,\"unit\":\"millisecond\"},\"connection.rtt\":{\"value\":0,\"unit\":\"millisecond\"},\"ttfb.requestTime\":{\"value\":49.900000000001455,\"unit\":\"millisecond\"}},\"platform\":\"javascript\",\"request\":{\"url\":\"https://failbondi.fail/acerca\",\"headers\":{\"User-Agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36\"}},\"event_id\":\"43c249086232441fa7ab05a6c135bcb8\",\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"sdk\":{\"integrations\":[\"InboundFilters\",\"FunctionToString\",\"BrowserApiErrors\",\"Breadcrumbs\",\"GlobalHandlers\",\"LinkedErrors\",\"Dedupe\",\"HttpContext\",\"BrowserSession\",\"BrowserTracing\"],\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\",\"packages\":[{\"name\":\"npm:@sentry/sveltekit\",\"version\":\"8.47.0\"},{\"name\":\"npm:@sentry/svelte\",\"version\":\"8.47.0\"}]},\"breadcrumbs\":[{\"timestamp\":1793143886.639,\"category\":\"fetch\",\"data\":{\"method\":\"POST\",\"url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143886580&ver=1.215.3&compression=base64\",\"__span\":\"907c3f9dc9446d5c\",\"status_code\":200},\"type\":\"http\"}],\"modules\":{\"svelteKit\":\"latest\"}}",
-  "guardado": "acerca___api_4508570755465216_envelope_"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/assets/0.nbuEj4wu.css",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/rate/rate.css?tp4hat",
   "status": 200,
   "type": "stylesheet",
   "content_type": "text/css",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_assets_0.nbuEj4wu.css"
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_rate_rate.css"
  },
  {
-  "etapa": "consulta_0226",
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/entry/start.DlVELbDv.js",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_search/css/search.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_search_css_search.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_campana_gubernamental/css/argentinagobar_campana_gubernamental.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_campana_gubernamental_css_argentinagobar_cam"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/field_hidden/field_hidden.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_field_hidden_field_hidden.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_webform/css/custom-chosen.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_webform_css_custom-chosen.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/user_prune/css/user_prune.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_user_prune_css_user_prune.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/form-single-submit.js?v=7.103",
   "status": 200,
   "type": "script",
-  "content_type": "text/javascript",
+  "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_entry_start.DlVELbDv.js"
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___misc_form-single-submit.js"
  },
  {
-  "etapa": "consulta_0226",
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/entry.Csn-TgBM.js",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/views/css/views.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_views_css_views.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/system/system.base.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___modules_system_system.base.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/field/theme/field.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___modules_field_theme_field.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/sites/default/files/languages/es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js?tp4hat",
   "status": 200,
   "type": "script",
-  "content_type": "text/javascript",
+  "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_entry.Csn-TgBM.js"
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___sites_default_files_languages_es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/jquery-html-prefilter-3.5.0-backport.js?v=3.7.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___misc_jquery-html-prefilter-3.5.0-backport.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jquery_update/js/jquery_browser.js?v=0.0.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_jquery_update_js_jquery_browser.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/entityreference/js/entityreference.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_entityreference_js_entityreference.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/libraries/jquery.jquery-371/jquery-3.7.1.min.js?v=3.7.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_libraries_jquery.jquery-371_jquery-3.7.1.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/node/node.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___modules_node_node.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/css/galeria.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_drupar_filtros_css_galeria.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/panels/css/panels.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_panels_css_panels.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/argentinagobar/argentinagobar_theme/logo_argentina-azul.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://fonts.googleapis.com/css2?family=Encode+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css; charset=utf-8",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___css2"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jgm_subastas/css/aabe.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_jgm_subastas_css_aabe.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/poncho.min.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_css_poncho.min.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css; charset=utf-8",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___ajax_libs_font-awesome_4.7.0_css_font-awesome.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_infoleg/css/infoleg_normativa.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_infoleg_css_infoleg_normativa.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/icono-arg.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_css_icono-arg.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/css/bootstrap.min.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_vendor_bootstrap_css_bootstrap.min.css"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/libraries/jquery.jquery-migrate/jquery-migrate-3.5.2.min.js?v=3.5.2",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_libraries_jquery.jquery-migrate_jquery-migrate-3.5.2.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/jquery.once.js?v=1.2",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___misc_jquery.once.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/jquery-extend-3.4.0.js?v=3.7.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___misc_jquery-extend-3.4.0.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/drupal.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___misc_drupal.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_areas/js/colorFondoGrupoAtajos.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_areas_js_colorFondoGrupoAtajos.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_tramites/js/resize_media.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_tramites_js_resize_media.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_usuarios/js/limpiarCampo.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_usuarios_js_limpiarCampo.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_infoleg/js/infoleg_normativa.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_infoleg_js_infoleg_normativa.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/galeria.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_drupar_filtros_js_galeria.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jgm_subastas/js/aabe.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_jgm_subastas_js_aabe.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_webform/js/button.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_webform_js_button.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/vuce_calendario/js/button.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_vuce_calendario_js_button.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_campana_gubernamental/js/argentinagobar_campana_gubernamental.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_campana_gubernamental_js_argentinagobar_camp"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/js/bootstrap.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_vendor_bootstrap_js_bootstrap.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/scrolltotop.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_js_scrolltotop.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/datatables.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_js_datatables.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/device-breadcrumb.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_js_device-breadcrumb.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/device-breadcrumb-listener.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_js_device-breadcrumb-listener.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jquery_update/js/jquery_position.js?v=0.0.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_jquery_update_js_jquery_position.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/mdBlank.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_drupar_filtros_js_mdBlank.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_search/js/solr_search.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_argentinagobar_argentinagobar_search_js_solr_search.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/intl.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_poncho_js_intl.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/jquery.touchSwipe.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_modules_contrib_drupar_filtros_js_jquery.touchSwipe.min.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/bootstrap/js/bootstrap.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___profiles_argentinagobar_themes_contrib_bootstrap_js_bootstrap.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css; charset=utf-8",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___css2"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0",
+  "status": 200,
+  "type": "font",
+  "content_type": "application/octet-stream; charset=utf-8",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwr7Iw.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.googletagmanager.com/gtm.js?id=GTM-P68ZXT",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___gtm.js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "GET",
+  "url": "https://www.googletagmanager.com/gtag/js?id=G-RYBJESQW41&cx=c&gtm=4e6c80",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___gtag_js"
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "POST",
+  "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.argentina.gob.ar%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&scrsrc=www.googletagmanager.com&rnd=1519750400.1796855844&navt=n&npa=1&ep.ads_data_redaction=0&_tu=CA&gtm=45He6c80v71807370za200zd71807370xeaxf1&gcs=G101&gcd=13p3t3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385423~124664541~124706729~124706737&tft=1796855843858&tfd=1238&fmt=8",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "POST",
+  "url": "https://pagead2.googlesyndication.com/measurement/conversion?random=1796855843340&cv=11&tid=G-RYBJESQW41&fst=1796855843340&fmt=8&en=first_visit&gtm=45je6c80v882561080z871807370za20gzb71807370zd71807370xecxf1&gcs=G101&gcd=13p3t3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737&u_w=1280&u_h=720&url=https%3A%2F%2Fwww.argentina.gob.ar%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&gacid=1514100643.1796855844&hn=www.googleadservices.com&frm=0&tiba=Estad%C3%ADsticas%20del%20transporte%20ferroviario%20%7C%20Argentina.gob.ar&npa=1&pscdl=denied&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&_tu=CA&rcb=19",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "",
+  "post_data": null
+ },
+ {
+  "etapa": "transporte_cnrt_estadisticas-ferroviarias",
+  "method": "POST",
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-RYBJESQW41&gtm=45je6c80v882561080z871807370za20gzb71807370zd71807370xf1&_p=1796855842937&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGAC&_prs=ok&cid=1514100643.1796855844&frm=0&pscdl=denied&rcb=19&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737&dt=Estad%C3%ADsticas%20del%20transporte%20ferroviario%20%7C%20Argentina.gob.ar&dl=https%3A%2F%2Fwww.argentina.gob.ar%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&dp=%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&sid=1796855843&sct=1&seg=0&_tu=CA&en=page_view&_fv=2&_nsi=1&_ss=1&ep.arg_nodo_id=169354&ep.arg_ministerio=Ministerio%20de%20Econom%C3%ADa&ep.arg_organismo_dependencia=Comisi%C3%B3n%20Nacional%20de%20Regulaci%C3%B3n%20del%20Transporte&ep.arg_contenido_tipo=book&ep.arg_nodos_padres_id=57799%202333%2050691&ep.arg_timestamp=2026-12-09T22%3A37%3A23.236%2B00%3A00&ep.arg_hostname=www.argentina.gob.ar&tfd=1237",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "post_data": null,
+  "guardado": "transporte_cnrt_estadisticas-ferroviarias___g_collect"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/acerca",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/argentinagobar/argentinagobar_theme/logo_argentina-azul.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/system/system.base.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___modules_system_system.base.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_search/css/search.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_search_css_search.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_webform/css/custom-chosen.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_webform_css_custom-chosen.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/field/theme/field.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___modules_field_theme_field.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/field_hidden/field_hidden.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_field_hidden_field_hidden.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_infoleg/css/infoleg_normativa.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_infoleg_css_infoleg_normativa.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/modules/node/node.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___modules_node_node.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/user_prune/css/user_prune.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_user_prune_css_user_prune.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/views/css/views.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_views_css_views.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/ctools/css/ctools.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_ctools_css_ctools.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/css/galeria.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_drupar_filtros_css_galeria.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jgm_subastas/css/aabe.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_jgm_subastas_css_aabe.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/panels/css/panels.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_panels_css_panels.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/rate/rate.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_rate_rate.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_campana_gubernamental/css/argentinagobar_campana_gubernamental.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_campana_gubernamental_css_argentinagobar_campana_gubernamental.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css; charset=utf-8",
+  "post_data": null,
+  "guardado": "consulta_0226___ajax_libs_font-awesome_4.7.0_css_font-awesome.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://fonts.googleapis.com/css2?family=Encode+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css; charset=utf-8",
+  "post_data": null,
+  "guardado": "consulta_0226___css2"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/css/bootstrap.min.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_vendor_bootstrap_css_bootstrap.min.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0",
+  "status": 200,
+  "type": "font",
+  "content_type": "application/octet-stream; charset=utf-8",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://fonts.gstatic.com/s/lora/v37/0QIvMX1D_JOuMwr7Iw.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/icono-arg.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_css_icono-arg.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/css/poncho.min.css?tp4hat",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_css_poncho.min.css"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/libraries/jquery.jquery-371/jquery-3.7.1.min.js?v=3.7.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_libraries_jquery.jquery-371_jquery-3.7.1.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/libraries/jquery.jquery-migrate/jquery-migrate-3.5.2.min.js?v=3.5.2",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_libraries_jquery.jquery-migrate_jquery-migrate-3.5.2.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/misc/jquery-extend-3.4.0.js?v=3.7.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___misc_jquery-extend-3.4.0.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/transporte/cnrt/estadisticas-ferroviarias",
   "status": 200,
   "type": "document",
-  "content_type": "text/html",
+  "content_type": "text/html; charset=utf-8",
   "post_data": null,
-  "guardado": "consulta_0226___acerca"
+  "guardado": "consulta_0226___transporte_cnrt_estadisticas-ferroviarias"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/runtime.BVg55-zi.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_runtime.BVg55-zi.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/entry/app.Ddrg6ap6.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_entry_app.Ddrg6ap6.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/disclose-version.BKIpyz32.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_disclose-version.BKIpyz32.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/stores.DgSmSITM.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_stores.DgSmSITM.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/render.WPOn1qXf.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_render.WPOn1qXf.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/svelte-head.CWgiuA-e.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_svelte-head.CWgiuA-e.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/props.BhKx9rAc.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_props.BhKx9rAc.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/this.3O_fRTEM.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_this.3O_fRTEM.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/0.sLNiPhyU.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_nodes_0.sLNiPhyU.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/3.CWhTJFOR.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_nodes_3.CWhTJFOR.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/legacy.CaDdV04V.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_legacy.CaDdV04V.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/attributes.Cdoa6Xkk.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_attributes.Cdoa6Xkk.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/twitter-card.D6cU9UhA.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_twitter-card.D6cU9UhA.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/footer.irhuIVsV.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_footer.irhuIVsV.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/lifecycle.Dhrqs-NG.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_lifecycle.Dhrqs-NG.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+  "url": "https://www.argentina.gob.ar/misc/jquery-html-prefilter-3.5.0-backport.js?v=3.7.1",
   "status": 200,
   "type": "script",
   "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226___cdn-cgi_scripts_5c5dd728_cloudflare-static_email-decode.min.js"
+  "guardado": "consulta_0226___misc_jquery-html-prefilter-3.5.0-backport.js"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/1.CcBzkYI8.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_nodes_1.CcBzkYI8.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://us-assets.i.posthog.com/array/phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk/config.js",
+  "url": "https://www.argentina.gob.ar/misc/jquery.once.js?v=1.2",
   "status": 200,
   "type": "script",
   "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226___array_phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk_config.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "POST",
-  "url": "https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "data=eyJ0b2tlbiI6InBoY19yWnBWbzFmT1padXRJVEJkNGlBWFJiR3U0WnBuZzB5N2xwT1VnazlGaXprIiwiZGlzdGluY3RfaWQiOiIwMWExN2ZiNC01MmYyLTc0Y2YtYTk4NS1iMTdiZjU5ODg0YTUiLCJncm91cHMiOnt9fQ%3D%3D",
-  "guardado": "consulta_0226___decide_"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "POST",
-  "url": "https://o4508549255266304.ingest.us.sentry.io/api/4508570755465216/envelope/?sentry_version=7&sentry_key=2b0f8d068605d79a5cdb9e3f5ac0af06&sentry_client=sentry.javascript.sveltekit%2F8.47.0",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "{\"sent_at\":\"2026-10-27T23:31:54.274Z\",\"sdk\":{\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\"}}\n{\"type\":\"session\"}\n{\"sid\":\"f1c9e8cb24d14bc5a4e58d07695fe1b4\",\"init\":true,\"started\":\"2026-10-27T23:31:54.274Z\",\"timestamp\":\"2026-10-27T23:31:54.274Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"environment\":\"production\",\"user_agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36\"}}",
-  "guardado": "consulta_0226___api_4508570755465216_envelope_"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "POST",
-  "url": "https://o4508549255266304.ingest.us.sentry.io/api/4508570755465216/envelope/?sentry_version=7&sentry_key=2b0f8d068605d79a5cdb9e3f5ac0af06&sentry_client=sentry.javascript.sveltekit%2F8.47.0",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "{\"event_id\":\"28bf41db39974409892808b3a4db7cc7\",\"sent_at\":\"2026-10-27T23:31:55.315Z\",\"sdk\":{\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\"},\"trace\":{\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"public_key\":\"2b0f8d068605d79a5cdb9e3f5ac0af06\",\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"sample_rate\":\"1\",\"transaction\":\"GET /acerca\",\"sampled\":\"true\"}}\n{\"type\":\"transaction\"}\n{\"contexts\":{\"trace\":{\"parent_span_id\":\"9425a4ca032cd5db\",\"span_id\":\"9c82927b7095dd4d\",\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"data\":{\"sentry.origin\":\"auto.pageload.sveltekit\",\"sentry.op\":\"pageload\",\"sentry.source\":\"route\",\"sentry.sample_rate\":1,\"effectiveConnectionType\":\"4g\",\"deviceMemory\":\"16 GB\",\"hardwareConcurrency\":\"4\",\"performance.timeOrigin\":1793143914.195,\"performance.activationStart\":0,\"lcp.element\":\"div.prose.prose-neutral.dark:prose-invert.max-w-[600px].mx-auto.p-4 > p\",\"lcp.loadTime\":0,\"lcp.renderTime\":84,\"lcp.size\":73884,\"sentry.idle_span_finish_reason\":\"idleTimeout\"},\"op\":\"pageload\",\"origin\":\"auto.pageload.sveltekit\"}},\"spans\":[{\"data\":{\"sentry.origin\":\"auto.http.browser\",\"sentry.op\":\"http.client\",\"url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64\",\"type\":\"fetch\",\"http.method\":\"POST\",\"http.url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64\",\"server.address\":\"us.i.posthog.com\",\"http.response.status_code\":200,\"network.protocol.version\":\"unknown\",\"network.protocol.name\":\"\",\"http.request.redirect_start\":1793143914.195,\"http.request.fetch_start\":1793143914.3023999,\"http.request.domain_lookup_start\":1793143914.195,\"http.request.domain_lookup_end\":1793143914.195,\"http.request.connect_start\":1793143914.195,\"http.request.secure_connection_start\":1793143914.195,\"http.request.connection_end\":1793143914.195,\"http.request.request_start\":1793143914.195,\"http.request.response_start\":1793143914.195,\"http.request.response_end\":1793143914.3077},\"description\":\"POST https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64\",\"op\":\"http.client\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"b881ddcf325adca0\",\"start_timestamp\":1793143914.3025,\"status\":\"ok\",\"timestamp\":1793143914.3088,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.http.browser\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.unloadEvent\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.unloadEvent\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a21627f1ed3762aa\",\"start_timestamp\":1793143914.2531998,\"timestamp\":1793143914.2531998,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.domContentLoadedEvent\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.domContentLoadedEvent\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9e4c296c65998495\",\"start_timestamp\":1793143914.2635,\"timestamp\":1793143914.2635,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.loadEvent\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.loadEvent\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"861ce05f9f9fee11\",\"start_timestamp\":1793143914.2653,\"timestamp\":1793143914.2653,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.connect\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.connect\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"8fbf2e43d42738a5\",\"start_timestamp\":1793143914.1963,\"timestamp\":1793143914.1963,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.TLS/SSL\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.TLS/SSL\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a5f388fa12928fe8\",\"start_timestamp\":1793143914.1963,\"timestamp\":1793143914.1963,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.cache\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.cache\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"b513ab39fa88fa13\",\"start_timestamp\":1793143914.1963,\"timestamp\":1793143914.1963,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.DNS\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.DNS\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"8bfad3aa1621e012\",\"start_timestamp\":1793143914.1963,\"timestamp\":1793143914.1963,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.request\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.request\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9cf3c5e1a60d1aff\",\"start_timestamp\":1793143914.197,\"timestamp\":1793143914.2484999,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.ui.browser.metrics\",\"sentry.op\":\"browser.response\"},\"description\":\"https://failbondi.fail/acerca\",\"op\":\"browser.response\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a7a31a077b6840cc\",\"start_timestamp\":1793143914.248,\"timestamp\":1793143914.2484999,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.ui.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.link\",\"http.response_transfer_size\":0,\"http.response_content_length\":8439,\"http.decoded_response_content_length\":57351,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/assets/0.nbuEj4wu.css\",\"op\":\"resource.link\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"ba741cfe83ced10b\",\"start_timestamp\":1793143914.2556,\"timestamp\":1793143914.2556,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":219,\"http.decoded_response_content_length\":381,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/entry/start.DlVELbDv.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a43aa2972dd55919\",\"start_timestamp\":1793143914.2575,\"timestamp\":1793143914.2575,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":11783,\"http.decoded_response_content_length\":32995,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/entry.Csn-TgBM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"949adc082ff1c1ca\",\"start_timestamp\":1793143914.2575998,\"timestamp\":1793143914.2575998,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":5212,\"http.decoded_response_content_length\":14365,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/runtime.BVg55-zi.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"8451ba4b5306321f\",\"start_timestamp\":1793143914.2577999,\"timestamp\":1793143914.2577999,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":37891,\"http.decoded_response_content_length\":123117,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/entry/app.Ddrg6ap6.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a69f78a4c4cc1e24\",\"start_timestamp\":1793143914.2579,\"timestamp\":1793143914.2579,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":1618,\"http.decoded_response_content_length\":3725,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/disclose-version.BKIpyz32.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9ed589985abdcfff\",\"start_timestamp\":1793143914.2581,\"timestamp\":1793143914.2581,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":530,\"http.decoded_response_content_length\":1111,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/stores.DgSmSITM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"8dc307605b90eaba\",\"start_timestamp\":1793143914.2581,\"timestamp\":1793143914.2581,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":1027,\"http.decoded_response_content_length\":2042,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/render.WPOn1qXf.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"8bad3075a2bc3ad2\",\"start_timestamp\":1793143914.2582998,\"timestamp\":1793143914.2582998,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":705,\"http.decoded_response_content_length\":1549,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/svelte-head.CWgiuA-e.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9a0434fdee939a3b\",\"start_timestamp\":1793143914.2584,\"timestamp\":1793143914.2584,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":2226,\"http.decoded_response_content_length\":5469,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/props.BhKx9rAc.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9cc13e353718f3df\",\"start_timestamp\":1793143914.2584999,\"timestamp\":1793143914.2584999,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":349,\"http.decoded_response_content_length\":638,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/this.3O_fRTEM.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"ac25fb2f00d45874\",\"start_timestamp\":1793143914.2587,\"timestamp\":1793143914.2587,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":50995,\"http.decoded_response_content_length\":185444,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/0.sLNiPhyU.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"976a37e187a0f8f1\",\"start_timestamp\":1793143914.2588,\"timestamp\":1793143914.2588,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":1263,\"http.decoded_response_content_length\":3670,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/3.CWhTJFOR.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a936005f676a7f6e\",\"start_timestamp\":1793143914.2589,\"timestamp\":1793143914.2589,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":213,\"http.decoded_response_content_length\":361,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/legacy.CaDdV04V.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"88cb490ae8b2006b\",\"start_timestamp\":1793143914.2591,\"timestamp\":1793143914.2591,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":1367,\"http.decoded_response_content_length\":3125,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/attributes.Cdoa6Xkk.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"bcad7b6ca7e2eee1\",\"start_timestamp\":1793143914.2593,\"timestamp\":1793143914.2593,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":235,\"http.decoded_response_content_length\":403,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/twitter-card.D6cU9UhA.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"830618a8e137a9bd\",\"start_timestamp\":1793143914.2593,\"timestamp\":1793143914.2593,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":1675,\"http.decoded_response_content_length\":4336,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/footer.irhuIVsV.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a463472efad1a4a0\",\"start_timestamp\":1793143914.2595,\"timestamp\":1793143914.2595,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":462,\"http.decoded_response_content_length\":844,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/chunks/lifecycle.Dhrqs-NG.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"ad7cc155c82c94d7\",\"start_timestamp\":1793143914.2596,\"timestamp\":1793143914.2596,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":661,\"http.decoded_response_content_length\":1239,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"991aea012da80233\",\"start_timestamp\":1793143914.26,\"timestamp\":1793143914.26,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"mark\"},\"description\":\"sentry-tracing-init\",\"op\":\"mark\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"a7f4f6751b601ae0\",\"start_timestamp\":1793143914.2687,\"timestamp\":1793143914.2687,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":546,\"http.decoded_response_content_length\":1152,\"http.response_delivery_type\":\"cache\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"failbondi.fail\",\"url.same_origin\":true},\"description\":\"/_app/immutable/nodes/1.CcBzkYI8.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"9f68d945a445a293\",\"start_timestamp\":1793143914.276,\"timestamp\":1793143914.276,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"paint\"},\"description\":\"first-paint\",\"op\":\"paint\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"81d97c95a6bf2122\",\"start_timestamp\":1793143914.279,\"timestamp\":1793143914.279,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"paint\"},\"description\":\"first-contentful-paint\",\"op\":\"paint\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"b955add441d6ec43\",\"start_timestamp\":1793143914.279,\"timestamp\":1793143914.279,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"},{\"data\":{\"sentry.origin\":\"auto.resource.browser.metrics\",\"sentry.op\":\"resource.script\",\"http.response_transfer_size\":0,\"http.response_content_length\":0,\"http.decoded_response_content_length\":0,\"http.response_delivery_type\":\"\",\"resource.render_blocking_status\":\"non-blocking\",\"url.scheme\":\"https\",\"server.address\":\"us-assets.i.posthog.com\",\"url.same_origin\":false},\"description\":\"https://us-assets.i.posthog.com/array/phc_rZpVo1fOZZutITBd4iAXRbGu4Zpng0y7lpOUgk9Fizk/config.js\",\"op\":\"resource.script\",\"parent_span_id\":\"9c82927b7095dd4d\",\"span_id\":\"af218a8eed883e47\",\"start_timestamp\":1793143914.3013,\"timestamp\":1793143914.3013,\"trace_id\":\"9b14e8187e4507cc07b741c568750423\",\"origin\":\"auto.resource.browser.metrics\"}],\"start_timestamp\":1793143914.1963,\"timestamp\":1793143914.3088,\"transaction\":\"/acerca\",\"type\":\"transaction\",\"transaction_info\":{\"source\":\"route\"},\"measurements\":{\"ttfb\":{\"value\":53,\"unit\":\"millisecond\"},\"lcp\":{\"value\":84,\"unit\":\"millisecond\"},\"fp\":{\"value\":84,\"unit\":\"millisecond\"},\"fcp\":{\"value\":84,\"unit\":\"millisecond\"},\"connection.rtt\":{\"value\":0,\"unit\":\"millisecond\"},\"ttfb.requestTime\":{\"value\":51,\"unit\":\"millisecond\"}},\"platform\":\"javascript\",\"request\":{\"url\":\"https://failbondi.fail/acerca\",\"headers\":{\"User-Agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36\"}},\"event_id\":\"28bf41db39974409892808b3a4db7cc7\",\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"sdk\":{\"integrations\":[\"InboundFilters\",\"FunctionToString\",\"BrowserApiErrors\",\"Breadcrumbs\",\"GlobalHandlers\",\"LinkedErrors\",\"Dedupe\",\"HttpContext\",\"BrowserSession\",\"BrowserTracing\"],\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\",\"packages\":[{\"name\":\"npm:@sentry/sveltekit\",\"version\":\"8.47.0\"},{\"name\":\"npm:@sentry/svelte\",\"version\":\"8.47.0\"}]},\"breadcrumbs\":[{\"timestamp\":1793143914.308,\"category\":\"fetch\",\"data\":{\"method\":\"POST\",\"url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64\",\"__span\":\"b881ddcf325adca0\",\"status_code\":200},\"type\":\"http\"}],\"modules\":{\"svelteKit\":\"latest\"}}",
-  "guardado": "consulta_0226___api_4508570755465216_envelope_"
+  "guardado": "consulta_0226___misc_jquery.once.js"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/each.BOIRXKm_.js",
+  "url": "https://www.argentina.gob.ar/misc/drupal.js?tp4hat",
   "status": 200,
   "type": "script",
-  "content_type": "text/javascript",
+  "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_each.BOIRXKm_.js"
+  "guardado": "consulta_0226___misc_drupal.js"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/en-US.CeIg9gR3.js",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jquery_update/js/jquery_browser.js?v=0.0.1",
   "status": 200,
   "type": "script",
-  "content_type": "text/javascript",
+  "content_type": "application/javascript",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_en-US.CeIg9gR3.js"
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_jquery_update_js_jquery_browser.js"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/assets/flight-summary-chart.D5BSERWx.css",
+  "url": "https://www.argentina.gob.ar/misc/form-single-submit.js?v=7.103",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___misc_form-single-submit.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_areas/js/colorFondoGrupoAtajos.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_areas_js_colorFondoGrupoAtajos.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_tramites/js/resize_media.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_tramites_js_resize_media.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_usuarios/js/limpiarCampo.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_usuarios_js_limpiarCampo.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/entityreference/js/entityreference.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_entityreference_js_entityreference.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_infoleg/js/infoleg_normativa.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_infoleg_js_infoleg_normativa.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/sites/default/files/languages/es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___sites_default_files_languages_es_-ItMtJilxuuiLFTCnmK_k5zP6zPqMXd_ji181zFXfvs.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/mdBlank.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_drupar_filtros_js_mdBlank.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/galeria.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_drupar_filtros_js_galeria.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/drupar_filtros/js/jquery.touchSwipe.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_drupar_filtros_js_jquery.touchSwipe.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jgm_subastas/js/aabe.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_jgm_subastas_js_aabe.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_webform/js/button.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_webform_js_button.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/vuce_calendario/js/button.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_vuce_calendario_js_button.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_campana_gubernamental/js/argentinagobar_campana_gubernamental.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_campana_gubernamental_js_argentinagobar_campana_gubernamental.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/vendor/bootstrap/js/bootstrap.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_vendor_bootstrap_js_bootstrap.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/scrolltotop.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_js_scrolltotop.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/datatables.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_js_datatables.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/intl.min.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_js_intl.min.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/device-breadcrumb.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_js_device-breadcrumb.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/poncho/js/device-breadcrumb-listener.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_poncho_js_device-breadcrumb-listener.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/contrib/jquery_update/js/jquery_position.js?v=0.0.1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_contrib_jquery_update_js_jquery_position.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/modules/argentinagobar/argentinagobar_search/js/solr_search.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_modules_argentinagobar_argentinagobar_search_js_solr_search.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.argentina.gob.ar/profiles/argentinagobar/themes/contrib/bootstrap/js/bootstrap.js?tp4hat",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript",
+  "post_data": null,
+  "guardado": "consulta_0226___profiles_argentinagobar_themes_contrib_bootstrap_js_bootstrap.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://www.googletagmanager.com/gtm.js?id=GTM-P68ZXT",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8",
+  "post_data": null,
+  "guardado": "consulta_0226___gtm.js"
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "GET",
+  "url": "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
   "status": 200,
   "type": "stylesheet",
-  "content_type": "text/css",
+  "content_type": "text/css; charset=utf-8",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_assets_flight-summary-chart.D5BSERWx.css"
+  "guardado": "consulta_0226___css2"
  },
  {
   "etapa": "consulta_0226",
   "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/time-bar.Btq0FsbV.js",
+  "url": "https://www.googletagmanager.com/gtag/js?id=G-RYBJESQW41&cx=c&gtm=4e6c80",
   "status": 200,
   "type": "script",
-  "content_type": "text/javascript",
+  "content_type": "application/javascript; charset=UTF-8",
   "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_time-bar.Btq0FsbV.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/aerolineas.t9PBoTFw.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_aerolineas.t9PBoTFw.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/colors.xAMgvq2Y.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_colors.xAMgvq2Y.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/index.BJHUjY14.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_index.BJHUjY14.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/aerolineas-airports-subset-alias.DQ8iaIbl.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_aerolineas-airports-subset-alias.DQ8iaIbl.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/flight-summary-chart.D1ijsd57.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_flight-summary-chart.D1ijsd57.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/nodes/6.Cz-E-HF7.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_nodes_6.Cz-E-HF7.js"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/date/2026-10-27/__data.json?x-sveltekit-invalidated=01",
-  "status": 200,
-  "type": "fetch",
-  "content_type": "application/json",
-  "post_data": null,
-  "guardado": "consulta_0226___date_2026-10-27___data.json"
- },
- {
-  "etapa": "consulta_0226",
-  "method": "GET",
-  "url": "https://failbondi.fail/_app/immutable/chunks/index.DQjj5QnF.js",
-  "status": 200,
-  "type": "script",
-  "content_type": "text/javascript",
-  "post_data": null,
-  "guardado": "consulta_0226____app_immutable_chunks_index.DQjj5QnF.js"
+  "guardado": "consulta_0226___gtag_js"
  },
  {
   "etapa": "consulta_0226",
   "method": "POST",
-  "url": "https://o4508549255266304.ingest.us.sentry.io/api/4508570755465216/envelope/?sentry_version=7&sentry_key=2b0f8d068605d79a5cdb9e3f5ac0af06&sentry_client=sentry.javascript.sveltekit%2F8.47.0",
+  "url": "https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.argentina.gob.ar%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&scrsrc=www.googletagmanager.com&rnd=1265922881.1796855871&navt=n&npa=1&ep.ads_data_redaction=0&_tu=CA&gtm=45He6c80v71807370za200zd71807370xeaxf1&gcs=G101&gcd=13p3t3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385423~124706729~124706737&tft=1796855871493&tfd=675&fmt=8",
   "status": 200,
   "type": "fetch",
-  "content_type": "application/json",
-  "post_data": "{\"event_id\":\"d8b9b3ba47034820a50abd48086c8386\",\"sent_at\":\"2026-10-27T23:31:58.778Z\",\"sdk\":{\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\"},\"trace\":{\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"public_key\":\"2b0f8d068605d79a5cdb9e3f5ac0af06\",\"trace_id\":\"35821d18418c4b4da7cda7a59c0878db\",\"sample_rate\":\"1\",\"transaction\":\"/date/[date]\",\"sampled\":\"true\"}}\n{\"type\":\"transaction\"}\n{\"contexts\":{\"trace\":{\"span_id\":\"b8cb2268619bc96e\",\"trace_id\":\"35821d18418c4b4da7cda7a59c0878db\",\"data\":{\"sentry.origin\":\"auto.navigation.sveltekit\",\"sentry.op\":\"navigation\",\"sentry.source\":\"route\",\"sentry.sveltekit.navigation.type\":\"link\",\"sentry.sveltekit.navigation.from\":\"/acerca\",\"sentry.sveltekit.navigation.to\":\"/date/[date]\",\"sentry.sample_rate\":1,\"effectiveConnectionType\":\"4g\",\"deviceMemory\":\"16 GB\",\"hardwareConcurrency\":\"4\",\"sentry.idle_span_finish_reason\":\"idleTimeout\"},\"op\":\"navigation\",\"origin\":\"auto.navigation.sveltekit\"}},\"spans\":[{\"data\":{\"sentry.origin\":\"auto.ui.sveltekit\",\"sentry.op\":\"ui.sveltekit.routing\",\"sentry.sveltekit.navigation.type\":\"link\",\"sentry.sveltekit.navigation.from\":\"/acerca\",\"sentry.sveltekit.navigation.to\":\"/date/[date]\"},\"description\":\"SvelteKit Route Change\",\"op\":\"ui.sveltekit.routing\",\"parent_span_id\":\"b8cb2268619bc96e\",\"span_id\":\"ac4661f5daacedbf\",\"start_timestamp\":1793143916.509,\"timestamp\":1793143917.777,\"trace_id\":\"35821d18418c4b4da7cda7a59c0878db\",\"origin\":\"auto.ui.sveltekit\"}],\"start_timestamp\":1793143916.5088,\"timestamp\":1793143917.777,\"transaction\":\"/date/[date]\",\"type\":\"transaction\",\"transaction_info\":{\"source\":\"route\"},\"platform\":\"javascript\",\"request\":{\"url\":\"https://failbondi.fail/date/2026-10-27\",\"headers\":{\"User-Agent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.8078.4 Safari/537.36\"}},\"event_id\":\"d8b9b3ba47034820a50abd48086c8386\",\"environment\":\"production\",\"release\":\"78688783950b42fe95561d6a7a2b5979\",\"sdk\":{\"integrations\":[\"InboundFilters\",\"FunctionToString\",\"BrowserApiErrors\",\"Breadcrumbs\",\"GlobalHandlers\",\"LinkedErrors\",\"Dedupe\",\"HttpContext\",\"BrowserSession\",\"BrowserTracing\"],\"name\":\"sentry.javascript.sveltekit\",\"version\":\"8.47.0\",\"packages\":[{\"name\":\"npm:@sentry/sveltekit\",\"version\":\"8.47.0\"},{\"name\":\"npm:@sentry/svelte\",\"version\":\"8.47.0\"}]},\"breadcrumbs\":[{\"timestamp\":1793143914.308,\"category\":\"fetch\",\"data\":{\"method\":\"POST\",\"url\":\"https://us.i.posthog.com/decide/?v=3&ip=1&_=1793143914301&ver=1.215.3&compression=base64\",\"__span\":\"b881ddcf325adca0\",\"status_code\":200},\"type\":\"http\"},{\"timestamp\":1793143915.315,\"category\":\"sentry.transaction\",\"event_id\":\"28bf41db39974409892808b3a4db7cc7\",\"message\":\"28bf41db39974409892808b3a4db7cc7\"},{\"timestamp\":1793143916.503,\"category\":\"ui.click\",\"message\":\"a.transition-colors.hover:text-neutral-900.dark:hover:text-neutral-100\"},{\"timestamp\":1793143916.598,\"category\":\"fetch\",\"data\":{\"method\":\"GET\",\"url\":\"https://failbondi.fail/date/2026-10-27/__data.json?x-sveltekit-invalidated=01\",\"__span\":\"97c30246b681bed7\",\"status_code\":200},\"type\":\"http\"},{\"timestamp\":1793143917.744,\"category\":\"navigation\",\"data\":{\"from\":\"/acerca\",\"to\":\"/date/2026-10-27\"}}],\"modules\":{\"svelteKit\":\"latest\"}}",
-  "guardado": "consulta_0226___api_4508570755465216_envelope_"
+  "content_type": "",
+  "post_data": null
+ },
+ {
+  "etapa": "consulta_0226",
+  "method": "POST",
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-RYBJESQW41&gtm=45je6c80v882561080z871807370za20gzb71807370zd71807370xf1&_p=1796855870839&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAGQC&cid=1514100643.1796855844&frm=0&pscdl=denied&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124664541~124706729~124706737&dt=Estad%C3%ADsticas%20del%20transporte%20ferroviario%20%7C%20Argentina.gob.ar&dl=https%3A%2F%2Fwww.argentina.gob.ar%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&dp=%2Ftransporte%2Fcnrt%2Festadisticas-ferroviarias&sid=1796855843&sct=1&seg=1&_tu=CA&en=page_view&ep.arg_nodo_id=169354&ep.arg_ministerio=Ministerio%20de%20Econom%C3%ADa&ep.arg_organismo_dependencia=Comisi%C3%B3n%20Nacional%20de%20Regulaci%C3%B3n%20del%20Transporte&ep.arg_contenido_tipo=book&ep.arg_nodos_padres_id=57799%202333%2050691&ep.arg_timestamp=2026-12-09T22%3A37%3A50.964%2B00%3A00&ep.arg_hostname=www.argentina.gob.ar&_et=1&tfd=5675",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "post_data": null,
+  "guardado": "consulta_0226___g_collect"
  }
 ]

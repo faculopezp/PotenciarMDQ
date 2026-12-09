@@ -1,0 +1,11 @@
+/* Oculta el wrapper del subtipo hasta que el JS decida mostrarlo */
+#edit-field-subtipo-aabe {
+    display: none;
+}
+/* Radios en línea desde el principio */
+#edit-field-tipo-aabe .form-item,
+#edit-field-subtipo-aabe .form-item {
+    display: inline-block;
+    margin-right: 20px;
+    vertical-align: middle;
+}
