@@ -32,26 +32,27 @@ Operados = no cancelados. ANAC cuenta despegues y aterrizajes de línea.
 | 2026 | 9 | 94 | 84 | 93 | 83 | 8778 | 8761 | 0.2 | 8623 | 8729 | -1.2 |
 | 2026 | 10 | 107 | 95 | 106 | 95 | 9351 | 9083 | 3.0 | 9667 | 9459 | 2.2 |
 | 2026 | 11 | 110 |  | 111 |  | 10829 |  |  | 11404 |  |  |
-| 2026 | 12 | 24 |  | 23 |  | 2098 |  |  | 2209 |  |  |
+| 2026 | 12 | 44 |  | 42 |  | 4176 |  |  | 4388 |  |  |
 
 ## 2. Estados informados
 
 | movimiento | estado | cancelado | vuelos | con_horario_real |
 |---|---|---|---|---|
-| llegada | Aterrizado | False | 1823 | 1823 |
-| llegada |  | False | 41 | 0 |
+| llegada | Aterrizado | False | 1845 | 1845 |
+| llegada |  | False | 38 | 0 |
 | llegada | Cancelado | True | 25 | 0 |
 | llegada | Consulte Cía. | False | 2 | 0 |
 | llegada | Reprogramado | False | 1 | 0 |
-| salida | Despegado | False | 2972 | 2972 |
+| salida | Despegado | False | 2994 | 2994 |
 | salida | Cancelado | True | 75 | 0 |
-| salida | En Horario | False | 27 | 0 |
+| salida | En Horario | False | 25 | 0 |
 | salida |  | False | 24 | 0 |
-| salida | Pre Embarque | False | 2 | 0 |
+| salida | Pre Embarque | False | 1 | 0 |
 | salida | Reprogramado | False | 1 | 0 |
+| salida | NO OPERA | True | 1 | 0 |
+| salida | Cerrado | False | 1 | 0 |
 | salida | Demorado | False | 1 | 0 |
 | salida | Consulte Cía. | False | 1 | 0 |
-| salida | NO OPERA | True | 1 | 0 |
 
 ## 3. Posibles duplicados (mismo sentido, programado y matrícula)
 

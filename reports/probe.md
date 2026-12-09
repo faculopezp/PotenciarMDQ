@@ -1,4 +1,4 @@
-# Probe de fuentes — 2026-12-05 19:15 UTC
+# Probe de fuentes — 2026-12-09 22:40 UTC
 
 ## `anac_movimientos` (ckan_package)
 - OK `https://datos.transporte.gob.ar` dataset `aterrizajes-y-despegues-procesados-por-la-administracion-nacional-de-aviacion-civil-anac`: 8 recursos
@@ -194,7 +194,7 @@ ADT;;;Aeródromo;"BANDERA/AGROSERVICIOS DOÑA TERESA";"28°51'19""S  62°15'53""
 ```
 
 ## `clima_mdq` (openmeteo)
-- HTTP 200 `https://archive-api.open-meteo.com/v1/archive?latitude=-37.9342&longitude=-57.5733&start_date=2019-01-01&end_date=2026-11-29&daily=weather_code%2Cprecipitation_`
+- HTTP 200 `https://archive-api.open-meteo.com/v1/archive?latitude=-37.9342&longitude=-57.5733&start_date=2019-01-01&end_date=2026-12-03&daily=weather_code%2Cprecipitation_`
 
 ## `anac_informes_mensuales` (url_pattern)
 - 0/60 URLs existen
@@ -221,7 +221,7 @@ ADT;;;Aeródromo;"BANDERA/AGROSERVICIOS DOÑA TERESA";"28°51'19""S  62°15'53""
 - HTTP 403, content-type `text/html; charset=UTF-8`
 
 ## `yvera_busqueda` (ckan_search)
-- ❌ HTTPError: 403 Client Error: Forbidden for url: https://data-turismo.jefatura.gob.ar/api/3/action/package_search?q=evyth&rows=20&start=0
+- ❌ HTTPError: 403 Client Error: Forbidden for url: https://datos.yvera.gob.ar/api/3/action/package_search?q=evyth&rows=20&start=0
 
 ## `mdp_portal_catalogo` (dkan_package)
 - OK `https://datos.mardelplata.gob.ar/?q=api/3/action`: 451 datasets; coinciden: ['arribos-de-turistas', 'turismo-estable-estadía-promedio', 'transportes-de-acceso-la-ciudad', 'transportes-escolares-habilitados', 'encuesta-permanente-de-hogares-eph-evolución-de-indicadores-mercado-de-trabajo', 'transporte-urbano-por-ramal', 'transporte-urbano-por-empresa', 'turismo-en-fines-de-semana-largo', 'movimientos-del-aeropuerto-internacional-astor-piazzolla', 'pasajeros-del-aeropuerto-astor-piazzolla', 'arribo-de-turistas-por-medio-de-transporte', 'procedencia-de-turistas', 'flota-de-transporte-público-de-pasajeros', 'pasajeros-transporte-interurbano-en-autobus-estudio-origen-destino', 'vuelos-comerciales-pasajeros-por-tramo', 'vuelos-comerciales-vuelos-por-tramo', 'transporte-público-de-pasajeros', 'líneas-de-transporte-público-de-pasajeros', 'vuelos-del-aeropuerto-internacional-astor-piazzolla', 'presupuesto-de-recursos-y-gastos-2022-del-ente-municipal-de-turismo-emtur-al-30062022', 'presupuesto-de-recursos-y-gastos-2022-del-ente-municipal-de-turismo-emtur-al-31032022', 'presupuesto-de-recursos-y-gastos-2022-del-ente-municipal-de-turismo-emtur-al-30092021', 'presupuesto-de-recursos-y-gastos-2022-del-ente-municipal-de-turismo-emtur-al-30092022', 'presupuesto-de-recursos-y-gastos-2022-del-ente-municipal-de-turismo-emtur-al-31122022', 'presupuesto-de-recursos-y-gastos-2023-del-ente-municipal-de-turismo-emtur-al-31032023', 'presupuesto-de-recursos-y-gastos-2023-del-ente-municipal-de-turismo-emtur-al-30062023', 'presupuesto-de-recursos-y-gastos-2023-del-ente-municipal-de-turismo-y-cultura-emturyc-al-4', 'presupuesto-de-recursos-y-gastos-2023-del-ente-municipal-de-turismo-y-cultura-emturyc-al', 'presupuesto-de-recursos-y-gastos-2024-del-ente-municipal-de-turismo-y-cultura-emturyc-al', 'presupuesto-de-recursos-y-gastos-2024-del-ente-municipal-de-turismo-y-cultura-emturyc-al-5', 'presupuesto-de-recursos-y-gastos-2024-del-ente-municipal-de-turismo-y-cultura-emturyc-al-11', 'presupuesto-de-recursos-y-gastos-2024-del-ente-municipal-de-turismo-y-cultura-emturyc-al-31', 'presupuesto-de-recursos-y-gastos-2025-del-ente-municipal-de-turismo-y-cultura-emturyc-al', 'presupuesto-de-recursos-y-gastos-2025-del-ente-municipal-de-turismo-y-cultura-emturyc-al-5', 'presupuesto-de-recursos-y-gastos-2025-del-ente-municipal-de-turismo-y-cultura-emturyc-al-11', 'presupuesto-de-recursos-y-gastos-2026-del-ente-municipal-de-turismo-y-cultura-emturyc-al', 'presupuesto-de-recursos-y-gastos-2025-del-ente-municipal-de-turismo-y-cultura-emturyc-al-12', 'presupuesto-de-recursos-y-gastos-2026-del-ente-municipal-de-turismo-y-cultura-emturyc-al-5', 'presupuesto-de-recursos-y-gastos-2026-del-ente-municipal-de-turismo-y-cultura-emturyc-al-11']
@@ -710,10 +710,7 @@ ADT;;;Aeródromo;"BANDERA/AGROSERVICIOS DOÑA TERESA";"28°51'19""S  62°15'53""
     > Febrero,30.0,38.4,17.4,13.3,0.9
     > Marzo,37.4,24.6,28.4,9.0,0.6
   - `csv` Procedencia de turistas año 2007 — https://datos.mardelplata.gob.ar/sites/default/files/procedencia-turistas-2007.csv — mod Date changed  Mié, 21/11/2018 - 16:19
-    > Mes,Ciudad de Buenos Aires,Gran Bs As,Pcia Bs As,Resto del pa�s,Exterior
-    > Enero,34.3,25.5,16.2,22.0,1.6
-    > Febrero,34.3,25.5,16.2,22.0,1.3
-    > Marzo,41.7,30.5,18.1,8.5,1.1
+    > (sin vista previa: TimeoutError)
 ### `pasajeros-transporte-interurbano-en-autobus-estudio-origen-destino`
   - `csv` Pasajeros de transporte interurbano - Año 2017 — https://datos.mardelplata.gob.ar/sites/default/files/od-pasajeros-interurbanos-2017.csv — mod Date changed  Lun, 15/04/2019 - 12:14
     > A�o,Provincia origen,Localidad origen,Provincia destino,Localidad destino,Cantidad L�neas, Cantidad Pasajeros ,Cantidad Servicios
@@ -743,7 +740,10 @@ ADT;;;Aeródromo;"BANDERA/AGROSERVICIOS DOÑA TERESA";"28°51'19""S  62°15'53""
     > Febrero;5.5;6.5;6;5.3;5.6;5.8;5.4;5.4;5.4;5.5;5.4;5.2;5,5;5,6;6;5,6;5,8;5,7;5,5
     > Marzo;2.5;4.2;4.3;3.3;2.9;3.6;2.6;3.4;3.7;3.6;3.1;2.6;2,5;2,8;-;2,8;3,3;3,5;3,0
   - `csv` Estadía Promedio 2007-2021 — https://datos.mardelplata.gob.ar/sites/default/files/estadia-promedio-2007-2021.csv — mod Date changed  Jue, 10/11/2022 - 15:41
-    > (sin vista previa: TimeoutError)
+    > Mes;2006;2007;2008;2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021
+    > Enero;6.3;7.6;7.6;6.8;7;7.1;6.7;6.2;6.3;6.5;6.3;6;6,3;6,3;6,6;6,3
+    > Febrero;5.5;6.5;6;5.3;5.6;5.8;5.4;5.4;5.4;5.5;5.4;5.2;5,5;5,6;6;5,6
+    > Marzo;2.5;4.2;4.3;3.3;2.9;3.6;2.6;3.4;3.7;3.6;3.1;2.6;2,5;2,8;-;2,8
   - `csv` Turistas estables 2007-2020 — https://datos.mardelplata.gob.ar/sites/default/files/turistas-estables-2007-2020.csv — mod Date changed  Jue, 10/11/2022 - 15:45
     > Mes;2007;2008;2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020
     > Enero;348.100;328.687;289.801;320.676;328.935;314.665;282.874;289.143;306.639;279.415;270.719;278.713;263.104;296.590
@@ -756,4 +756,4 @@ ADT;;;Aeródromo;"BANDERA/AGROSERVICIOS DOÑA TERESA";"28°51'19""S  62°15'53""
 ## `failbondi` (failbondi_dump)
 
 ## `series_tiempo_busqueda` (static_file)
-- HTTP 200, content-type `application/json`
+- HTTP 522, content-type `text/html; charset=UTF-8`
