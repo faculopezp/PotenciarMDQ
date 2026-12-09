@@ -89,3 +89,21 @@ def test_hora_aa2000_corrige_cruce_de_anio():
     enero = datetime(2026, 1, 1)
     assert generic.hora_aa2000("31/12 23:50", enero) == datetime(2025, 12, 31, 23, 50)
     assert generic.hora_aa2000("", ref) is None
+
+
+def test_export_conserva_json_si_el_mart_sale_vacio(tmp_path):
+    import duckdb
+
+    from potenciar_mdq import web_export
+
+    marts, out = tmp_path / "marts", tmp_path / "web"
+    marts.mkdir()
+    out.mkdir()
+    con = duckdb.connect()
+    for mart in {**web_export.MARTS_WEB, **web_export.COLUMNAR}:
+        con.sql(f"COPY (SELECT 1 AS x WHERE false) TO '{marts / mart}.parquet' (FORMAT parquet)")
+    (out / "bus_anual.json").write_text('[{"anio":2023}]', encoding="utf-8")
+    web_export.export(marts, out, tmp_path / "qa.md")
+    assert (out / "bus_anual.json").read_text(encoding="utf-8") == '[{"anio":2023}]'
+    assert (out / "tren_anual.json").read_text(encoding="utf-8") == "[]"
+    assert "bus_anual.json" in (tmp_path / "qa.md").read_text(encoding="utf-8")

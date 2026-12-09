@@ -6,14 +6,17 @@ La web (Observable Framework) se compila en Vercel solo con Node: no necesita Py
 from __future__ import annotations
 
 import json
+import logging
 from datetime import date, datetime
 from pathlib import Path
 
 import duckdb
 
-from potenciar_mdq.settings import MARTS, ROOT, load_yaml
+from potenciar_mdq.settings import MARTS, REPORTS, ROOT, load_yaml
 
+log = logging.getLogger(__name__)
 WEB_DATA = ROOT / "web" / "src" / "data"
+QA_EXPORT = REPORTS / "qa" / "web_export.md"
 
 # mart -> nombre del archivo en la web
 MARTS_WEB = {
@@ -87,16 +90,30 @@ def _round(v):
     return round(v, 4) if isinstance(v, float) else v
 
 
-def export(marts: Path = MARTS, out: Path = WEB_DATA) -> list[Path]:
+def _tiene_datos(dest: Path) -> bool:
+    try:
+        return bool(json.loads(dest.read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        return False
+
+
+def export(marts: Path = MARTS, out: Path = WEB_DATA, reporte: Path = QA_EXPORT) -> list[Path]:
+    """Escribe los JSON de la web. Si un mart sale vacío (fuente caída y sin copia en raw) y el JSON
+    publicado tiene datos, se conserva el publicado: mejor el último dato bueno que una página
+    vacía. Lo conservado queda en reports/qa/web_export.md."""
     out.mkdir(parents=True, exist_ok=True)
-    written = []
+    written, conservados = [], []
     for mart, name in {**MARTS_WEB, **COLUMNAR}.items():
         cols, rows = _read(marts / f"{mart}.parquet")
+        dest = out / f"{name}.json"
+        if not rows and _tiene_datos(dest):
+            log.warning("%s vacío: se conserva %s", mart, dest.name)
+            conservados.append(f"| {mart} | {dest.name} |")
+            continue
         if mart in COLUMNAR:
             payload = {c: [_round(r[i]) for r in rows] for i, c in enumerate(cols)}
         else:
             payload = [{c: _round(v) for c, v in zip(cols, r, strict=True)} for r in rows]
-        dest = out / f"{name}.json"
         dest.write_text(
             json.dumps(payload, default=_default, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
@@ -112,4 +129,10 @@ def export(marts: Path = MARTS, out: Path = WEB_DATA) -> list[Path]:
         dest = out / f"{salida}.json"
         dest.write_text(json.dumps(filas, ensure_ascii=False, indent=1), encoding="utf-8")
         written.append(dest)
+    lineas = ["# Exportación a la web", ""]
+    lineas += (["Marts vacíos en esta corrida; la web conserva el último JSON con datos:", "",
+                "| mart | json conservado |", "|---|---|", *conservados] if conservados
+               else ["Todos los marts tenían datos."])
+    reporte.parent.mkdir(parents=True, exist_ok=True)
+    reporte.write_text("\n".join(lineas) + "\n", encoding="utf-8")
     return written
