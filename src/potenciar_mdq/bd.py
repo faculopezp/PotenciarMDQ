@@ -13,9 +13,11 @@ from pathlib import Path
 import duckdb
 
 from potenciar_mdq import dims
-from potenciar_mdq.settings import BD, BD_EXPORT, DATA, PROCESSED, SQL, mdq
+from potenciar_mdq.settings import BD, BD_EXPORT, DATA, PROCESSED, REPORTS, SQL, mdq
 
 log = logging.getLogger(__name__)
+SNAPSHOT_DIR = DATA / "snapshots"
+QA_SNAPSHOTS = REPORTS / "qa" / "snapshots.md"
 
 TABLAS = [
     "dim_fecha",
@@ -38,6 +40,20 @@ TABLAS = [
     "fct_vuelo_aa2000",
     "fct_bus_nacional_diario",
     "dim_bus_localidad",
+]
+
+# Tablas de fuentes que pueden caerse (Yvera bloquea a GitHub Actions desde nov-2026; la página de
+# la CNRT a veces sale vacía) y que el caché de raw no garantiza (GitHub borra cachés sin uso en 7
+# días). Cada corrida con datos guarda una copia en data/snapshots; si la tabla sale vacía, se
+# restaura la copia y queda constancia en reports/qa/snapshots.md.
+SNAPSHOTS = [
+    "fct_bus_nacional_diario",
+    "fct_bus_viaje",
+    "fct_bus_ruta_anual_publicada",
+    "fct_bus_ruta_anual",
+    "dim_bus_localidad",
+    "fct_tren_mensual",
+    "fct_evyth_mdq",
 ]
 
 # Micros (Yvera "Conectividad terrestre interurbana"): recurso -> columnas, para crear la tabla
@@ -94,6 +110,30 @@ def connect(path: Path = BD, read_only: bool = False) -> duckdb.DuckDBPyConnecti
     con = duckdb.connect(str(path), read_only=read_only)
     set_variables(con)
     return con
+
+
+def snapshots(con: duckdb.DuckDBPyConnection, carpeta: Path = SNAPSHOT_DIR,
+              reporte: Path = QA_SNAPSHOTS) -> None:
+    """Restaura desde data/snapshots las tablas vacías y guarda las que tienen datos."""
+    carpeta.mkdir(parents=True, exist_ok=True)
+    filas = ["# Copias de tablas de fuentes inestables", "",
+             "| tabla | filas | estado |", "|---|---|---|"]
+    for t in SNAPSHOTS:
+        pq = carpeta / f"{t}.parquet"
+        [(n,)] = con.execute(f"SELECT count(*) FROM {t}").fetchall()
+        if n:
+            con.execute(f"COPY {t} TO '{pq}' (FORMAT parquet, COMPRESSION zstd)")
+            estado = "fuente ok: copia actualizada"
+        elif pq.exists():
+            con.execute(f"CREATE OR REPLACE TABLE {t} AS SELECT * FROM read_parquet(?)", [str(pq)])
+            [(n,)] = con.execute(f"SELECT count(*) FROM {t}").fetchall()
+            estado = "⚠️ fuente caída: restaurada desde la copia"
+            log.warning("%s vacía: restaurada desde %s", t, pq)
+        else:
+            estado = "❌ fuente caída y sin copia"
+        filas.append(f"| {t} | {n:,} | {estado} |")
+    reporte.parent.mkdir(parents=True, exist_ok=True)
+    reporte.write_text("\n".join(filas) + "\n", encoding="utf-8")
 
 
 def build(processed: Path = PROCESSED, db_path: Path = BD, export: Path | None = BD_EXPORT) -> Path:
@@ -305,6 +345,7 @@ def build(processed: Path = PROCESSED, db_path: Path = BD, export: Path | None =
     for sql_file in sorted((SQL / "bd").glob("*.sql")):
         log.info("bd: %s", sql_file.name)
         con.execute(sql_file.read_text(encoding="utf-8"))
+    snapshots(con)
 
     con.execute("DROP TABLE stg_movimiento")
     con.execute("DROP TABLE mun_series")

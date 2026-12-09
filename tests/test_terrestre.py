@@ -107,3 +107,21 @@ def test_export_conserva_json_si_el_mart_sale_vacio(tmp_path):
     assert (out / "bus_anual.json").read_text(encoding="utf-8") == '[{"anio":2023}]'
     assert (out / "tren_anual.json").read_text(encoding="utf-8") == "[]"
     assert "bus_anual.json" in (tmp_path / "qa.md").read_text(encoding="utf-8")
+
+
+def test_snapshots_restaura_tabla_vacia_y_guarda_la_que_tiene_datos(tmp_path):
+    import duckdb
+
+    from potenciar_mdq import bd
+
+    con = duckdb.connect()
+    for t in bd.SNAPSHOTS:
+        con.execute(f"CREATE TABLE {t} (x INT)")
+    con.execute("INSERT INTO fct_tren_mensual VALUES (1), (2)")
+    bd.snapshots(con, tmp_path, tmp_path / "qa.md")
+    assert (tmp_path / "fct_tren_mensual.parquet").exists()
+    con.execute("DELETE FROM fct_tren_mensual")
+    bd.snapshots(con, tmp_path, tmp_path / "qa.md")
+    assert con.execute("SELECT count(*) FROM fct_tren_mensual").fetchone()[0] == 2
+    qa = (tmp_path / "qa.md").read_text(encoding="utf-8")
+    assert "restaurada" in qa and "sin copia" in qa

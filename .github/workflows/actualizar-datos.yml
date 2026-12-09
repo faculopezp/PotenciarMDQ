@@ -5,9 +5,16 @@ on:
   schedule:
     - cron: "17 11 5,20 * *"   # días 5 y 20 de cada mes, 08:17 hora argentina
   workflow_dispatch:
+    inputs:
+      copia_de_corrida:
+        description: >-
+          ID de una corrida anterior cuyo artefacto (data/bd) siembra data/snapshots si falta la
+          copia de alguna tabla (vacío = no)
+        default: ""
 
 permissions:
   contents: write
+  actions: read      # bajar el artefacto de otra corrida (copia_de_corrida)
 
 concurrency:
   group: actualizar-datos
@@ -30,6 +37,24 @@ jobs:
           path: data/raw
           key: raw-${{ github.run_id }}
           restore-keys: raw-
+
+      - name: Sembrar copias desde una corrida anterior
+        if: ${{ inputs.copia_de_corrida != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.copia_de_corrida }}
+          github-token: ${{ github.token }}
+          path: artefacto_previo
+          merge-multiple: true
+
+      - name: Copiar tablas sembradas que falten
+        if: ${{ inputs.copia_de_corrida != '' }}
+        run: |
+          mkdir -p data/snapshots
+          for t in $(uv run python -c "from potenciar_mdq.bd import SNAPSHOTS; print(*SNAPSHOTS)"); do
+            [ -f "data/snapshots/$t.parquet" ] || cp -v "artefacto_previo/data/bd/$t.parquet" data/snapshots/ || true
+          done
+          rm -rf artefacto_previo
 
       - name: Probe de fuentes
         run: uv run pmdq probe
@@ -59,7 +84,8 @@ jobs:
         run: |
           git config user.name "potenciar-mdq-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/src/data/*.json reports/probe.md reports/qa/*.md reports/fuentes data/municipal
+          git add web/src/data/*.json reports/probe.md reports/qa/*.md reports/fuentes data/municipal \
+            data/snapshots
           if git diff --cached --quiet; then
             echo "Sin cambios en los datos."
           else
